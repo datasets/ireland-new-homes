@@ -4,7 +4,7 @@ Ireland finished 36,000 new homes in 2025, the most in any year since this count
 
 - **2026 is running ahead of 2025.** The first nine months brought 26,800 new homes, 11% more than the same months a year earlier. The government's housing plan aims for [at least 300,000 new homes by 2030](https://assets.gov.ie/static/documents/eb4bd98c/DHBC_Progress_Report_H1_2026_web.pdf) (progress report, July 2026).
 - **Apartments went from one new home in ten in 2013 to one in three in 2025.** Four out of five of 2025's apartments were in Dublin. In the Dublin City council area, 96% of new homes were apartments.
-- **One-off houses have barely changed in number.** There were 4,800 in 2011 and 5,900 in 2025, but their share of all new homes fell from 69% to 16%.
+- **One-off houses fell from 69% of new homes in 2011 to 16% in 2025.** Their number still rose, from 4,800 to 5,900.
 - **The east builds the most for its size.** South Dublin, Louth and Fingal each finished about 11 or 12 for every 1,000 people in 2025. Longford finished 2, and Ireland 7.
 - **The population grew by 950,000 between April 2011 and April 2026, while 267,000 new homes were finished**: one for every 3.6 extra people.
 
