@@ -1,0 +1,885 @@
+{
+  "name": "ireland-new-homes",
+  "title": "New Homes Built in Ireland by Council",
+  "description": "Ireland finished 36,000 new homes in 2025, eight times as many as in 2013. New houses and apartments completed in each of the 31 council areas, every quarter since 2011, with yearly totals and homes per 1,000 people.",
+  "keywords": [
+    "new homes built in Ireland",
+    "Ireland new dwelling completions",
+    "houses built in Ireland per year",
+    "Ireland housing completions by county",
+    "Dublin apartments built",
+    "Ireland housing supply",
+    "new homes by council Ireland",
+    "CSO new dwelling completions"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Central Statistics Office (Ireland), table NDQ06: New Dwelling Completions by type of house and local authority",
+      "path": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NDQ06/CSV/1.0/en"
+    },
+    {
+      "title": "Central Statistics Office (Ireland), table NDQ05: New Dwelling Completions by local authority",
+      "path": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NDQ05/CSV/1.0/en"
+    },
+    {
+      "title": "Central Statistics Office (Ireland), table NDQ01: New Dwelling Completions by type of house, with seasonally adjusted figures",
+      "path": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NDQ01/CSV/1.0/en"
+    },
+    {
+      "title": "Central Statistics Office (Ireland), table NDQ04: ESB Connections by type of connection",
+      "path": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NDQ04/CSV/1.0/en"
+    },
+    {
+      "title": "Central Statistics Office (Ireland), table PEA01: Population Estimates (Persons in April)",
+      "path": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA01/CSV/1.0/en"
+    },
+    {
+      "title": "Central Statistics Office (Ireland), table FY003A: Population by administrative county, Census 2022",
+      "path": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/FY003A/CSV/1.0/en"
+    }
+  ],
+  "status": "monitored",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 130,
+    "gate": {
+      "resources": {
+        "new-homes-by-year": {
+          "key": "year",
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "new-homes-by-quarter": {
+          "key": "date",
+          "dateField": "date",
+          "maxKeyLoss": 0
+        },
+        "new-homes-by-council": {
+          "key": [
+            "date",
+            "council"
+          ],
+          "dateField": "date",
+          "maxKeyLoss": 0
+        },
+        "new-homes-by-council-year": {
+          "key": [
+            "year",
+            "council"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "new-homes-by-year",
+      "path": "data/new-homes-by-year.csv",
+      "title": "New homes finished in Ireland each year since 2011, by type",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "quarters",
+            "type": "integer",
+            "description": "Quarters of the year counted so far: 4 for a finished year, fewer for the current one.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "single_houses",
+            "type": "integer",
+            "description": "One-off houses, each connected to the electricity network on its own.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "scheme_houses",
+            "type": "integer",
+            "description": "Houses in a development of two or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "apartments",
+            "type": "integer",
+            "description": "Apartments in a development of two or more homes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "description": "All new homes: single houses, scheme houses and apartments.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "apartment_share",
+            "type": "number",
+            "description": "Apartments as a percentage of all new homes. Calculated by DataHub.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Estimated number of people living in Ireland in April of that year, rounded to the nearest 100.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "homes_per_1000",
+            "type": "number",
+            "description": "New homes finished in the year per 1,000 people, using that year's April population. Blank until all four quarters are in. Calculated by DataHub.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-homes-by-council-year",
+      "path": "data/new-homes-by-council-year.csv",
+      "title": "New homes finished in each council area each year since 2011, by type",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "council"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "quarters",
+            "type": "integer",
+            "description": "Quarters of the year counted so far: 4 for a finished year, fewer for the current one.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "council",
+            "type": "string",
+            "description": "Council area. Councils that merged in 2014 (Limerick, Waterford, Tipperary) appear as one throughout. Cork City and Cork County use the 2019 boundary for every year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "county",
+            "type": "string",
+            "description": "County the council belongs to, for joining to other data. Dublin has four councils, Cork and Galway two each.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "single_houses",
+            "type": "integer",
+            "description": "One-off houses, each connected to the electricity network on its own.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "scheme_houses",
+            "type": "integer",
+            "description": "Houses in a development of two or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "apartments",
+            "type": "integer",
+            "description": "Apartments in a development of two or more homes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "description": "All new homes: single houses, scheme houses and apartments.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "population_2022",
+            "type": "integer",
+            "description": "People counted in the council area at the 2022 census. The same figure is repeated for every year.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "homes_per_1000",
+            "type": "number",
+            "description": "New homes finished in the year per 1,000 people counted at the 2022 census. Blank until all four quarters are in. Calculated by DataHub.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-homes-by-council",
+      "path": "data/new-homes-by-council.csv",
+      "title": "New homes finished in each council area each quarter since 2011, by type",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "council"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "First day of the quarter.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "quarter",
+            "type": "integer",
+            "description": "Quarter of the year, 1 to 4.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "council",
+            "type": "string",
+            "description": "Council area. Councils that merged in 2014 (Limerick, Waterford, Tipperary) appear as one throughout. Cork City and Cork County use the 2019 boundary for every year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "county",
+            "type": "string",
+            "description": "County the council belongs to, for joining to other data. Dublin has four councils, Cork and Galway two each.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "single_houses",
+            "type": "integer",
+            "description": "One-off houses, each connected to the electricity network on its own.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "scheme_houses",
+            "type": "integer",
+            "description": "Houses in a development of two or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "apartments",
+            "type": "integer",
+            "description": "Apartments in a development of two or more homes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "description": "All new homes: single houses, scheme houses and apartments.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-homes-by-quarter",
+      "path": "data/new-homes-by-quarter.csv",
+      "title": "New homes finished in Ireland each quarter since 2011, with homes brought back into use",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "First day of the quarter.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "quarter",
+            "type": "integer",
+            "description": "Quarter of the year, 1 to 4.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "single_houses",
+            "type": "integer",
+            "description": "One-off houses, each connected to the electricity network on its own.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "scheme_houses",
+            "type": "integer",
+            "description": "Houses in a development of two or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "apartments",
+            "type": "integer",
+            "description": "Apartments in a development of two or more homes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "description": "All new homes: single houses, scheme houses and apartments.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total_seasonally_adjusted",
+            "type": "integer",
+            "description": "All new homes, adjusted for the usual pattern of the year. Blank where the statistics office has not published it.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "homes_in_unfinished_estates",
+            "type": "integer",
+            "description": "Homes already complete in 2011 in unfinished estates and connected to electricity since. Not counted as new homes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "reconnections",
+            "type": "integer",
+            "description": "Homes reconnected to electricity after two years or more without it. Not counted as new homes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "non_dwellings",
+            "type": "integer",
+            "description": "Other buildings on a domestic electricity connection, such as farm buildings and holiday homes. Not counted as new homes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "homes-by-year",
+      "title": "Ireland finished 36,000 new homes in 2025, eight times as many as in 2013",
+      "description": "New homes finished each year, by type. A year appears once all four of its quarters are in.",
+      "resources": [
+        "new-homes-by-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "filter": "toNumber(datum.quarters) == 4"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.total)",
+            "as": "all"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "fold": [
+                  "single_houses",
+                  "scheme_houses",
+                  "apartments"
+                ],
+                "as": [
+                  "k",
+                  "n"
+                ]
+              },
+              {
+                "calculate": "toNumber(datum.n)",
+                "as": "v"
+              },
+              {
+                "calculate": "datum.k == 'single_houses' ? 'One-off houses' : datum.k == 'scheme_houses' ? 'Houses in developments' : 'Apartments'",
+                "as": "kind"
+              },
+              {
+                "calculate": "datum.k == 'single_houses' ? 0 : datum.k == 'scheme_houses' ? 1 : 2",
+                "as": "o"
+              }
+            ],
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "stack": "zero",
+                "axis": {
+                  "title": "New homes finished in the year",
+                  "format": ",d",
+                  "tickCount": 5
+                }
+              },
+              "color": {
+                "field": "kind",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "One-off houses",
+                    "Houses in developments",
+                    "Apartments"
+                  ],
+                  "range": [
+                    "#c9ced6",
+                    "#8b929d",
+                    "#111827"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "order": {
+                "field": "o",
+                "type": "quantitative"
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "kind",
+                  "title": "Type"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "New homes",
+                  "format": ",d"
+                },
+                {
+                  "field": "all",
+                  "type": "quantitative",
+                  "title": "All new homes that year",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "window": [
+                  {
+                    "op": "max",
+                    "field": "yr",
+                    "as": "latest"
+                  }
+                ],
+                "frame": [
+                  null,
+                  null
+                ]
+              },
+              {
+                "filter": "datum.yr == 2013 || datum.yr == datum.latest"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -8,
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "all",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "all",
+                "type": "quantitative",
+                "format": ",d"
+              }
+            }
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "ordinal",
+            "axis": {
+              "title": "Year",
+              "labelAngle": 0,
+              "labelOverlap": true,
+              "format": "d"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "homes-per-1000-by-council",
+      "title": "In 2025 South Dublin finished 12 new homes for every 1,000 people; Longford finished 2",
+      "description": "New homes finished in 2025 per 1,000 people counted at the 2022 census, by council area. The dashed line is Ireland as a whole.",
+      "resources": [
+        "new-homes-by-council-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 620,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr == 2025"
+          },
+          {
+            "calculate": "toNumber(datum.homes_per_1000)",
+            "as": "rate"
+          },
+          {
+            "calculate": "toNumber(datum.total)",
+            "as": "n"
+          },
+          {
+            "calculate": "toNumber(datum.population_2022)",
+            "as": "people"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "aggregate": [
+                  {
+                    "op": "sum",
+                    "field": "n",
+                    "as": "n"
+                  },
+                  {
+                    "op": "sum",
+                    "field": "people",
+                    "as": "people"
+                  }
+                ]
+              },
+              {
+                "calculate": "1000 * datum.n / datum.people",
+                "as": "nat"
+              },
+              {
+                "calculate": "'Ireland: ' + format(datum.nat, '.1f')",
+                "as": "label"
+              }
+            ],
+            "layer": [
+              {
+                "mark": {
+                  "type": "text",
+                  "align": "left",
+                  "dx": 6,
+                  "y": 600,
+                  "fontSize": 12,
+                  "fontWeight": "bold",
+                  "color": "#111827"
+                },
+                "encoding": {
+                  "x": {
+                    "field": "nat",
+                    "type": "quantitative"
+                  },
+                  "text": {
+                    "field": "label"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "encoding": {
+              "y": {
+                "field": "council",
+                "type": "nominal",
+                "sort": {
+                  "field": "rate",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": null,
+                  "labelLimit": 160,
+                  "labelOverlap": false
+                }
+              },
+              "x": {
+                "field": "rate",
+                "type": "quantitative",
+                "axis": {
+                  "title": "New homes per 1,000 people, 2025",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    13
+                  ]
+                }
+              }
+            },
+            "layer": [
+              {
+                "mark": {
+                  "type": "bar"
+                },
+                "encoding": {
+                  "color": {
+                    "condition": {
+                      "test": "datum.council == 'South Dublin' || datum.council == 'Longford'",
+                      "value": "#111827"
+                    },
+                    "value": "#8b929d"
+                  },
+                  "tooltip": [
+                    {
+                      "field": "council",
+                      "title": "Council area"
+                    },
+                    {
+                      "field": "rate",
+                      "type": "quantitative",
+                      "title": "New homes per 1,000 people",
+                      "format": ".1f"
+                    },
+                    {
+                      "field": "n",
+                      "type": "quantitative",
+                      "title": "New homes in 2025",
+                      "format": ",d"
+                    },
+                    {
+                      "field": "people",
+                      "type": "quantitative",
+                      "title": "People at the 2022 census",
+                      "format": ",d"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "transform": [
+              {
+                "aggregate": [
+                  {
+                    "op": "sum",
+                    "field": "n",
+                    "as": "n"
+                  },
+                  {
+                    "op": "sum",
+                    "field": "people",
+                    "as": "people"
+                  }
+                ]
+              },
+              {
+                "calculate": "1000 * datum.n / datum.people",
+                "as": "nat"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                4,
+                3
+              ],
+              "color": "#111827",
+              "strokeWidth": 1.2
+            },
+            "encoding": {
+              "x": {
+                "field": "nat",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "encoding": {
+              "y": {
+                "field": "council",
+                "type": "nominal",
+                "sort": {
+                  "field": "rate",
+                  "order": "descending"
+                }
+              },
+              "x": {
+                "field": "rate",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "rate",
+                "type": "quantitative",
+                "format": ".1f"
+              }
+            },
+            "layer": [
+              {
+                "mark": {
+                  "type": "text",
+                  "align": "left",
+                  "dx": 4,
+                  "fontSize": 11,
+                  "stroke": "#ffffff",
+                  "strokeWidth": 4
+                }
+              },
+              {
+                "mark": {
+                  "type": "text",
+                  "align": "left",
+                  "dx": 4,
+                  "fontSize": 11,
+                  "color": "#111827"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

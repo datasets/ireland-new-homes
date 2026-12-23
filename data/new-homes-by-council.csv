@@ -1,0 +1,1954 @@
+date,year,quarter,council,county,single_houses,scheme_houses,apartments,total
+2011-01-01,2011,1,Carlow,Carlow,17,0,0,17
+2011-01-01,2011,1,Cavan,Cavan,21,39,1,61
+2011-01-01,2011,1,Clare,Clare,45,6,1,52
+2011-01-01,2011,1,Cork City,Cork,8,26,5,39
+2011-01-01,2011,1,Cork County,Cork,145,22,1,168
+2011-01-01,2011,1,Donegal,Donegal,82,24,12,118
+2011-01-01,2011,1,Dublin City,Dublin,6,7,59,72
+2011-01-01,2011,1,Dún Laoghaire-Rathdown,Dublin,16,6,8,30
+2011-01-01,2011,1,Fingal,Dublin,17,113,14,144
+2011-01-01,2011,1,Galway City,Galway,3,5,7,15
+2011-01-01,2011,1,Galway County,Galway,92,1,0,93
+2011-01-01,2011,1,Kerry,Kerry,51,8,3,62
+2011-01-01,2011,1,Kildare,Kildare,37,17,72,126
+2011-01-01,2011,1,Kilkenny,Kilkenny,36,1,3,40
+2011-01-01,2011,1,Laois,Laois,22,12,0,34
+2011-01-01,2011,1,Leitrim,Leitrim,20,0,22,42
+2011-01-01,2011,1,Limerick,Limerick,49,1,4,54
+2011-01-01,2011,1,Longford,Longford,9,2,0,11
+2011-01-01,2011,1,Louth,Louth,34,14,0,48
+2011-01-01,2011,1,Mayo,Mayo,64,3,0,67
+2011-01-01,2011,1,Meath,Meath,57,10,3,70
+2011-01-01,2011,1,Monaghan,Monaghan,23,3,0,26
+2011-01-01,2011,1,Offaly,Offaly,23,5,0,28
+2011-01-01,2011,1,Roscommon,Roscommon,26,0,0,26
+2011-01-01,2011,1,Sligo,Sligo,38,7,7,52
+2011-01-01,2011,1,South Dublin,Dublin,13,17,11,41
+2011-01-01,2011,1,Tipperary,Tipperary,40,12,11,63
+2011-01-01,2011,1,Waterford,Waterford,35,60,1,96
+2011-01-01,2011,1,Westmeath,Westmeath,22,11,0,33
+2011-01-01,2011,1,Wexford,Wexford,65,8,0,73
+2011-01-01,2011,1,Wicklow,Wicklow,40,7,27,74
+2011-04-01,2011,2,Carlow,Carlow,16,8,0,24
+2011-04-01,2011,2,Cavan,Cavan,27,1,0,28
+2011-04-01,2011,2,Clare,Clare,41,8,0,49
+2011-04-01,2011,2,Cork City,Cork,16,14,6,36
+2011-04-01,2011,2,Cork County,Cork,159,24,17,200
+2011-04-01,2011,2,Donegal,Donegal,106,32,1,139
+2011-04-01,2011,2,Dublin City,Dublin,13,7,89,109
+2011-04-01,2011,2,Dún Laoghaire-Rathdown,Dublin,12,5,51,68
+2011-04-01,2011,2,Fingal,Dublin,22,88,24,134
+2011-04-01,2011,2,Galway City,Galway,7,9,1,17
+2011-04-01,2011,2,Galway County,Galway,104,4,0,108
+2011-04-01,2011,2,Kerry,Kerry,65,2,0,67
+2011-04-01,2011,2,Kildare,Kildare,36,4,2,42
+2011-04-01,2011,2,Kilkenny,Kilkenny,41,9,0,50
+2011-04-01,2011,2,Laois,Laois,26,6,1,33
+2011-04-01,2011,2,Leitrim,Leitrim,13,0,0,13
+2011-04-01,2011,2,Limerick,Limerick,46,2,1,49
+2011-04-01,2011,2,Longford,Longford,12,0,2,14
+2011-04-01,2011,2,Louth,Louth,28,19,6,53
+2011-04-01,2011,2,Mayo,Mayo,46,9,4,59
+2011-04-01,2011,2,Meath,Meath,55,6,3,64
+2011-04-01,2011,2,Monaghan,Monaghan,20,0,1,21
+2011-04-01,2011,2,Offaly,Offaly,32,4,0,36
+2011-04-01,2011,2,Roscommon,Roscommon,29,23,2,54
+2011-04-01,2011,2,Sligo,Sligo,27,7,0,34
+2011-04-01,2011,2,South Dublin,Dublin,7,8,1,16
+2011-04-01,2011,2,Tipperary,Tipperary,44,50,0,94
+2011-04-01,2011,2,Waterford,Waterford,26,3,0,29
+2011-04-01,2011,2,Westmeath,Westmeath,30,6,1,37
+2011-04-01,2011,2,Wexford,Wexford,67,10,0,77
+2011-04-01,2011,2,Wicklow,Wicklow,21,12,4,37
+2011-07-01,2011,3,Carlow,Carlow,22,2,0,24
+2011-07-01,2011,3,Cavan,Cavan,43,2,0,45
+2011-07-01,2011,3,Clare,Clare,41,1,5,47
+2011-07-01,2011,3,Cork City,Cork,9,7,35,51
+2011-07-01,2011,3,Cork County,Cork,145,17,2,164
+2011-07-01,2011,3,Donegal,Donegal,99,15,1,115
+2011-07-01,2011,3,Dublin City,Dublin,17,4,20,41
+2011-07-01,2011,3,Dún Laoghaire-Rathdown,Dublin,11,0,4,15
+2011-07-01,2011,3,Fingal,Dublin,16,20,60,96
+2011-07-01,2011,3,Galway City,Galway,5,0,4,9
+2011-07-01,2011,3,Galway County,Galway,95,6,4,105
+2011-07-01,2011,3,Kerry,Kerry,55,19,3,77
+2011-07-01,2011,3,Kildare,Kildare,35,7,0,42
+2011-07-01,2011,3,Kilkenny,Kilkenny,45,39,0,84
+2011-07-01,2011,3,Laois,Laois,21,3,1,25
+2011-07-01,2011,3,Leitrim,Leitrim,14,0,0,14
+2011-07-01,2011,3,Limerick,Limerick,41,12,2,55
+2011-07-01,2011,3,Longford,Longford,8,4,0,12
+2011-07-01,2011,3,Louth,Louth,25,5,1,31
+2011-07-01,2011,3,Mayo,Mayo,75,39,10,124
+2011-07-01,2011,3,Meath,Meath,52,24,0,76
+2011-07-01,2011,3,Monaghan,Monaghan,29,2,2,33
+2011-07-01,2011,3,Offaly,Offaly,24,0,0,24
+2011-07-01,2011,3,Roscommon,Roscommon,30,8,0,38
+2011-07-01,2011,3,Sligo,Sligo,25,7,3,35
+2011-07-01,2011,3,South Dublin,Dublin,8,8,13,29
+2011-07-01,2011,3,Tipperary,Tipperary,60,12,1,73
+2011-07-01,2011,3,Waterford,Waterford,23,5,2,30
+2011-07-01,2011,3,Westmeath,Westmeath,21,1,2,24
+2011-07-01,2011,3,Wexford,Wexford,61,19,9,89
+2011-07-01,2011,3,Wicklow,Wicklow,42,17,1,60
+2011-10-01,2011,4,Carlow,Carlow,33,5,0,38
+2011-10-01,2011,4,Cavan,Cavan,23,14,0,37
+2011-10-01,2011,4,Clare,Clare,56,0,1,57
+2011-10-01,2011,4,Cork City,Cork,11,7,7,25
+2011-10-01,2011,4,Cork County,Cork,173,16,5,194
+2011-10-01,2011,4,Donegal,Donegal,78,4,6,88
+2011-10-01,2011,4,Dublin City,Dublin,8,0,75,83
+2011-10-01,2011,4,Dún Laoghaire-Rathdown,Dublin,14,2,1,17
+2011-10-01,2011,4,Fingal,Dublin,10,12,11,33
+2011-10-01,2011,4,Galway City,Galway,6,4,1,11
+2011-10-01,2011,4,Galway County,Galway,107,6,1,114
+2011-10-01,2011,4,Kerry,Kerry,69,4,6,79
+2011-10-01,2011,4,Kildare,Kildare,51,24,1,76
+2011-10-01,2011,4,Kilkenny,Kilkenny,46,0,8,54
+2011-10-01,2011,4,Laois,Laois,20,10,3,33
+2011-10-01,2011,4,Leitrim,Leitrim,15,1,0,16
+2011-10-01,2011,4,Limerick,Limerick,74,16,5,95
+2011-10-01,2011,4,Longford,Longford,13,0,0,13
+2011-10-01,2011,4,Louth,Louth,29,6,2,37
+2011-10-01,2011,4,Mayo,Mayo,74,14,0,88
+2011-10-01,2011,4,Meath,Meath,55,11,2,68
+2011-10-01,2011,4,Monaghan,Monaghan,27,4,1,32
+2011-10-01,2011,4,Offaly,Offaly,19,6,4,29
+2011-10-01,2011,4,Roscommon,Roscommon,31,0,0,31
+2011-10-01,2011,4,Sligo,Sligo,23,1,0,24
+2011-10-01,2011,4,South Dublin,Dublin,9,21,6,36
+2011-10-01,2011,4,Tipperary,Tipperary,60,8,0,68
+2011-10-01,2011,4,Waterford,Waterford,32,3,0,35
+2011-10-01,2011,4,Westmeath,Westmeath,22,4,2,28
+2011-10-01,2011,4,Wexford,Wexford,49,6,0,55
+2011-10-01,2011,4,Wicklow,Wicklow,30,17,0,47
+2012-01-01,2012,1,Carlow,Carlow,16,1,0,17
+2012-01-01,2012,1,Cavan,Cavan,19,1,0,20
+2012-01-01,2012,1,Clare,Clare,33,9,2,44
+2012-01-01,2012,1,Cork City,Cork,7,13,0,20
+2012-01-01,2012,1,Cork County,Cork,113,9,0,122
+2012-01-01,2012,1,Donegal,Donegal,69,35,10,114
+2012-01-01,2012,1,Dublin City,Dublin,7,3,47,57
+2012-01-01,2012,1,Dún Laoghaire-Rathdown,Dublin,7,6,0,13
+2012-01-01,2012,1,Fingal,Dublin,8,4,17,29
+2012-01-01,2012,1,Galway City,Galway,4,0,2,6
+2012-01-01,2012,1,Galway County,Galway,66,4,7,77
+2012-01-01,2012,1,Kerry,Kerry,41,4,1,46
+2012-01-01,2012,1,Kildare,Kildare,24,19,8,51
+2012-01-01,2012,1,Kilkenny,Kilkenny,26,0,0,26
+2012-01-01,2012,1,Laois,Laois,19,4,1,24
+2012-01-01,2012,1,Leitrim,Leitrim,15,0,0,15
+2012-01-01,2012,1,Limerick,Limerick,21,6,0,27
+2012-01-01,2012,1,Longford,Longford,7,10,0,17
+2012-01-01,2012,1,Louth,Louth,13,5,5,23
+2012-01-01,2012,1,Mayo,Mayo,35,6,0,41
+2012-01-01,2012,1,Meath,Meath,35,5,1,41
+2012-01-01,2012,1,Monaghan,Monaghan,20,21,1,42
+2012-01-01,2012,1,Offaly,Offaly,15,0,0,15
+2012-01-01,2012,1,Roscommon,Roscommon,17,1,1,19
+2012-01-01,2012,1,Sligo,Sligo,27,17,18,62
+2012-01-01,2012,1,South Dublin,Dublin,4,7,0,11
+2012-01-01,2012,1,Tipperary,Tipperary,31,9,0,40
+2012-01-01,2012,1,Waterford,Waterford,11,6,1,18
+2012-01-01,2012,1,Westmeath,Westmeath,24,0,0,24
+2012-01-01,2012,1,Wexford,Wexford,45,2,0,47
+2012-01-01,2012,1,Wicklow,Wicklow,18,4,1,23
+2012-04-01,2012,2,Carlow,Carlow,9,1,0,10
+2012-04-01,2012,2,Cavan,Cavan,22,0,1,23
+2012-04-01,2012,2,Clare,Clare,38,0,0,38
+2012-04-01,2012,2,Cork City,Cork,9,18,0,27
+2012-04-01,2012,2,Cork County,Cork,103,12,0,115
+2012-04-01,2012,2,Donegal,Donegal,65,3,6,74
+2012-04-01,2012,2,Dublin City,Dublin,11,1,25,37
+2012-04-01,2012,2,Dún Laoghaire-Rathdown,Dublin,8,3,0,11
+2012-04-01,2012,2,Fingal,Dublin,13,10,6,29
+2012-04-01,2012,2,Galway City,Galway,4,0,3,7
+2012-04-01,2012,2,Galway County,Galway,69,2,0,71
+2012-04-01,2012,2,Kerry,Kerry,46,2,0,48
+2012-04-01,2012,2,Kildare,Kildare,32,12,0,44
+2012-04-01,2012,2,Kilkenny,Kilkenny,18,0,0,18
+2012-04-01,2012,2,Laois,Laois,27,16,0,43
+2012-04-01,2012,2,Leitrim,Leitrim,7,0,0,7
+2012-04-01,2012,2,Limerick,Limerick,35,12,8,55
+2012-04-01,2012,2,Longford,Longford,11,13,0,24
+2012-04-01,2012,2,Louth,Louth,22,2,4,28
+2012-04-01,2012,2,Mayo,Mayo,50,6,0,56
+2012-04-01,2012,2,Meath,Meath,38,7,2,47
+2012-04-01,2012,2,Monaghan,Monaghan,18,0,0,18
+2012-04-01,2012,2,Offaly,Offaly,18,0,0,18
+2012-04-01,2012,2,Roscommon,Roscommon,24,1,0,25
+2012-04-01,2012,2,Sligo,Sligo,20,33,14,67
+2012-04-01,2012,2,South Dublin,Dublin,6,16,1,23
+2012-04-01,2012,2,Tipperary,Tipperary,29,1,0,30
+2012-04-01,2012,2,Waterford,Waterford,14,2,3,19
+2012-04-01,2012,2,Westmeath,Westmeath,18,0,0,18
+2012-04-01,2012,2,Wexford,Wexford,44,4,1,49
+2012-04-01,2012,2,Wicklow,Wicklow,19,17,2,38
+2012-07-01,2012,3,Carlow,Carlow,11,0,0,11
+2012-07-01,2012,3,Cavan,Cavan,23,0,0,23
+2012-07-01,2012,3,Clare,Clare,38,1,0,39
+2012-07-01,2012,3,Cork City,Cork,6,12,8,26
+2012-07-01,2012,3,Cork County,Cork,102,26,1,129
+2012-07-01,2012,3,Donegal,Donegal,83,9,0,92
+2012-07-01,2012,3,Dublin City,Dublin,8,25,35,68
+2012-07-01,2012,3,Dún Laoghaire-Rathdown,Dublin,12,20,1,33
+2012-07-01,2012,3,Fingal,Dublin,15,8,1,24
+2012-07-01,2012,3,Galway City,Galway,1,0,3,4
+2012-07-01,2012,3,Galway County,Galway,69,1,2,72
+2012-07-01,2012,3,Kerry,Kerry,39,1,0,40
+2012-07-01,2012,3,Kildare,Kildare,27,15,0,42
+2012-07-01,2012,3,Kilkenny,Kilkenny,21,0,0,21
+2012-07-01,2012,3,Laois,Laois,22,8,1,31
+2012-07-01,2012,3,Leitrim,Leitrim,9,3,1,13
+2012-07-01,2012,3,Limerick,Limerick,33,0,14,47
+2012-07-01,2012,3,Longford,Longford,16,13,0,29
+2012-07-01,2012,3,Louth,Louth,20,39,0,59
+2012-07-01,2012,3,Mayo,Mayo,53,0,1,54
+2012-07-01,2012,3,Meath,Meath,31,10,1,42
+2012-07-01,2012,3,Monaghan,Monaghan,26,1,0,27
+2012-07-01,2012,3,Offaly,Offaly,18,2,3,23
+2012-07-01,2012,3,Roscommon,Roscommon,14,2,0,16
+2012-07-01,2012,3,Sligo,Sligo,22,0,0,22
+2012-07-01,2012,3,South Dublin,Dublin,6,13,1,20
+2012-07-01,2012,3,Tipperary,Tipperary,48,9,0,57
+2012-07-01,2012,3,Waterford,Waterford,17,5,1,23
+2012-07-01,2012,3,Westmeath,Westmeath,20,0,1,21
+2012-07-01,2012,3,Wexford,Wexford,35,4,0,39
+2012-07-01,2012,3,Wicklow,Wicklow,23,17,18,58
+2012-10-01,2012,4,Carlow,Carlow,16,1,0,17
+2012-10-01,2012,4,Cavan,Cavan,32,0,1,33
+2012-10-01,2012,4,Clare,Clare,37,2,0,39
+2012-10-01,2012,4,Cork City,Cork,9,7,6,22
+2012-10-01,2012,4,Cork County,Cork,118,25,5,148
+2012-10-01,2012,4,Donegal,Donegal,76,1,1,78
+2012-10-01,2012,4,Dublin City,Dublin,8,28,35,71
+2012-10-01,2012,4,Dún Laoghaire-Rathdown,Dublin,13,21,0,34
+2012-10-01,2012,4,Fingal,Dublin,18,19,12,49
+2012-10-01,2012,4,Galway City,Galway,2,1,2,5
+2012-10-01,2012,4,Galway County,Galway,85,1,5,91
+2012-10-01,2012,4,Kerry,Kerry,59,0,25,84
+2012-10-01,2012,4,Kildare,Kildare,38,28,4,70
+2012-10-01,2012,4,Kilkenny,Kilkenny,22,22,0,44
+2012-10-01,2012,4,Laois,Laois,22,4,0,26
+2012-10-01,2012,4,Leitrim,Leitrim,9,0,0,9
+2012-10-01,2012,4,Limerick,Limerick,43,31,34,108
+2012-10-01,2012,4,Longford,Longford,7,0,0,7
+2012-10-01,2012,4,Louth,Louth,34,47,0,81
+2012-10-01,2012,4,Mayo,Mayo,45,0,0,45
+2012-10-01,2012,4,Meath,Meath,52,11,0,63
+2012-10-01,2012,4,Monaghan,Monaghan,15,0,0,15
+2012-10-01,2012,4,Offaly,Offaly,24,2,0,26
+2012-10-01,2012,4,Roscommon,Roscommon,16,0,0,16
+2012-10-01,2012,4,Sligo,Sligo,16,2,0,18
+2012-10-01,2012,4,South Dublin,Dublin,13,42,20,75
+2012-10-01,2012,4,Tipperary,Tipperary,38,3,0,41
+2012-10-01,2012,4,Waterford,Waterford,30,6,2,38
+2012-10-01,2012,4,Westmeath,Westmeath,18,2,0,20
+2012-10-01,2012,4,Wexford,Wexford,49,4,2,55
+2012-10-01,2012,4,Wicklow,Wicklow,25,5,0,30
+2013-01-01,2013,1,Carlow,Carlow,6,1,0,7
+2013-01-01,2013,1,Cavan,Cavan,15,0,0,15
+2013-01-01,2013,1,Clare,Clare,26,1,0,27
+2013-01-01,2013,1,Cork City,Cork,7,6,3,16
+2013-01-01,2013,1,Cork County,Cork,78,8,2,88
+2013-01-01,2013,1,Donegal,Donegal,41,9,4,54
+2013-01-01,2013,1,Dublin City,Dublin,4,7,25,36
+2013-01-01,2013,1,Dún Laoghaire-Rathdown,Dublin,7,15,0,22
+2013-01-01,2013,1,Fingal,Dublin,4,11,12,27
+2013-01-01,2013,1,Galway City,Galway,3,0,0,3
+2013-01-01,2013,1,Galway County,Galway,71,4,0,75
+2013-01-01,2013,1,Kerry,Kerry,32,2,5,39
+2013-01-01,2013,1,Kildare,Kildare,16,17,1,34
+2013-01-01,2013,1,Kilkenny,Kilkenny,19,0,0,19
+2013-01-01,2013,1,Laois,Laois,9,4,0,13
+2013-01-01,2013,1,Leitrim,Leitrim,10,0,0,10
+2013-01-01,2013,1,Limerick,Limerick,28,7,11,46
+2013-01-01,2013,1,Longford,Longford,8,0,0,8
+2013-01-01,2013,1,Louth,Louth,15,33,0,48
+2013-01-01,2013,1,Mayo,Mayo,34,0,4,38
+2013-01-01,2013,1,Meath,Meath,23,13,0,36
+2013-01-01,2013,1,Monaghan,Monaghan,13,3,0,16
+2013-01-01,2013,1,Offaly,Offaly,12,0,0,12
+2013-01-01,2013,1,Roscommon,Roscommon,21,1,0,22
+2013-01-01,2013,1,Sligo,Sligo,26,0,4,30
+2013-01-01,2013,1,South Dublin,Dublin,2,21,5,28
+2013-01-01,2013,1,Tipperary,Tipperary,23,2,0,25
+2013-01-01,2013,1,Waterford,Waterford,20,3,0,23
+2013-01-01,2013,1,Westmeath,Westmeath,13,0,0,13
+2013-01-01,2013,1,Wexford,Wexford,29,0,0,29
+2013-01-01,2013,1,Wicklow,Wicklow,23,6,1,30
+2013-04-01,2013,2,Carlow,Carlow,9,0,1,10
+2013-04-01,2013,2,Cavan,Cavan,16,1,0,17
+2013-04-01,2013,2,Clare,Clare,30,0,1,31
+2013-04-01,2013,2,Cork City,Cork,7,62,0,69
+2013-04-01,2013,2,Cork County,Cork,83,18,0,101
+2013-04-01,2013,2,Donegal,Donegal,56,2,2,60
+2013-04-01,2013,2,Dublin City,Dublin,12,19,80,111
+2013-04-01,2013,2,Dún Laoghaire-Rathdown,Dublin,14,10,0,24
+2013-04-01,2013,2,Fingal,Dublin,11,13,1,25
+2013-04-01,2013,2,Galway City,Galway,3,0,28,31
+2013-04-01,2013,2,Galway County,Galway,57,0,0,57
+2013-04-01,2013,2,Kerry,Kerry,42,0,0,42
+2013-04-01,2013,2,Kildare,Kildare,18,34,0,52
+2013-04-01,2013,2,Kilkenny,Kilkenny,23,2,9,34
+2013-04-01,2013,2,Laois,Laois,17,5,2,24
+2013-04-01,2013,2,Leitrim,Leitrim,8,0,4,12
+2013-04-01,2013,2,Limerick,Limerick,35,0,1,36
+2013-04-01,2013,2,Longford,Longford,7,0,0,7
+2013-04-01,2013,2,Louth,Louth,23,56,0,79
+2013-04-01,2013,2,Mayo,Mayo,42,1,2,45
+2013-04-01,2013,2,Meath,Meath,28,9,0,37
+2013-04-01,2013,2,Monaghan,Monaghan,13,2,0,15
+2013-04-01,2013,2,Offaly,Offaly,14,0,0,14
+2013-04-01,2013,2,Roscommon,Roscommon,15,0,1,16
+2013-04-01,2013,2,Sligo,Sligo,15,0,0,15
+2013-04-01,2013,2,South Dublin,Dublin,3,14,8,25
+2013-04-01,2013,2,Tipperary,Tipperary,33,5,0,38
+2013-04-01,2013,2,Waterford,Waterford,15,6,0,21
+2013-04-01,2013,2,Westmeath,Westmeath,17,1,0,18
+2013-04-01,2013,2,Wexford,Wexford,33,5,1,39
+2013-04-01,2013,2,Wicklow,Wicklow,22,16,3,41
+2013-07-01,2013,3,Carlow,Carlow,16,0,0,16
+2013-07-01,2013,3,Cavan,Cavan,13,3,0,16
+2013-07-01,2013,3,Clare,Clare,24,1,1,26
+2013-07-01,2013,3,Cork City,Cork,9,4,1,14
+2013-07-01,2013,3,Cork County,Cork,91,12,0,103
+2013-07-01,2013,3,Donegal,Donegal,51,11,0,62
+2013-07-01,2013,3,Dublin City,Dublin,10,22,25,57
+2013-07-01,2013,3,Dún Laoghaire-Rathdown,Dublin,10,20,0,30
+2013-07-01,2013,3,Fingal,Dublin,10,50,1,61
+2013-07-01,2013,3,Galway City,Galway,6,2,1,9
+2013-07-01,2013,3,Galway County,Galway,58,4,0,62
+2013-07-01,2013,3,Kerry,Kerry,47,7,0,54
+2013-07-01,2013,3,Kildare,Kildare,27,24,0,51
+2013-07-01,2013,3,Kilkenny,Kilkenny,29,1,1,31
+2013-07-01,2013,3,Laois,Laois,16,2,0,18
+2013-07-01,2013,3,Leitrim,Leitrim,10,0,0,10
+2013-07-01,2013,3,Limerick,Limerick,22,2,0,24
+2013-07-01,2013,3,Longford,Longford,7,2,0,9
+2013-07-01,2013,3,Louth,Louth,14,21,2,37
+2013-07-01,2013,3,Mayo,Mayo,35,6,0,41
+2013-07-01,2013,3,Meath,Meath,23,9,1,33
+2013-07-01,2013,3,Monaghan,Monaghan,18,0,0,18
+2013-07-01,2013,3,Offaly,Offaly,8,2,0,10
+2013-07-01,2013,3,Roscommon,Roscommon,13,7,0,20
+2013-07-01,2013,3,Sligo,Sligo,22,0,1,23
+2013-07-01,2013,3,South Dublin,Dublin,6,26,1,33
+2013-07-01,2013,3,Tipperary,Tipperary,19,3,1,23
+2013-07-01,2013,3,Waterford,Waterford,18,6,0,24
+2013-07-01,2013,3,Westmeath,Westmeath,17,0,0,17
+2013-07-01,2013,3,Wexford,Wexford,58,2,0,60
+2013-07-01,2013,3,Wicklow,Wicklow,20,18,3,41
+2013-10-01,2013,4,Carlow,Carlow,8,1,0,9
+2013-10-01,2013,4,Cavan,Cavan,21,0,0,21
+2013-10-01,2013,4,Clare,Clare,32,7,0,39
+2013-10-01,2013,4,Cork City,Cork,7,48,4,59
+2013-10-01,2013,4,Cork County,Cork,88,28,3,119
+2013-10-01,2013,4,Donegal,Donegal,74,0,0,74
+2013-10-01,2013,4,Dublin City,Dublin,10,40,40,90
+2013-10-01,2013,4,Dún Laoghaire-Rathdown,Dublin,11,39,82,132
+2013-10-01,2013,4,Fingal,Dublin,11,60,1,72
+2013-10-01,2013,4,Galway City,Galway,4,2,1,7
+2013-10-01,2013,4,Galway County,Galway,65,2,0,67
+2013-10-01,2013,4,Kerry,Kerry,51,7,1,59
+2013-10-01,2013,4,Kildare,Kildare,28,29,0,57
+2013-10-01,2013,4,Kilkenny,Kilkenny,23,3,2,28
+2013-10-01,2013,4,Laois,Laois,21,9,0,30
+2013-10-01,2013,4,Leitrim,Leitrim,9,0,0,9
+2013-10-01,2013,4,Limerick,Limerick,35,9,64,108
+2013-10-01,2013,4,Longford,Longford,9,2,0,11
+2013-10-01,2013,4,Louth,Louth,24,17,0,41
+2013-10-01,2013,4,Mayo,Mayo,54,36,0,90
+2013-10-01,2013,4,Meath,Meath,41,9,4,54
+2013-10-01,2013,4,Monaghan,Monaghan,29,7,0,36
+2013-10-01,2013,4,Offaly,Offaly,17,1,1,19
+2013-10-01,2013,4,Roscommon,Roscommon,22,0,0,22
+2013-10-01,2013,4,Sligo,Sligo,19,2,1,22
+2013-10-01,2013,4,South Dublin,Dublin,9,45,2,56
+2013-10-01,2013,4,Tipperary,Tipperary,43,2,3,48
+2013-10-01,2013,4,Waterford,Waterford,13,9,1,23
+2013-10-01,2013,4,Westmeath,Westmeath,14,1,3,18
+2013-10-01,2013,4,Wexford,Wexford,51,10,0,61
+2013-10-01,2013,4,Wicklow,Wicklow,18,8,0,26
+2014-01-01,2014,1,Carlow,Carlow,11,11,0,22
+2014-01-01,2014,1,Cavan,Cavan,24,1,0,25
+2014-01-01,2014,1,Clare,Clare,23,15,0,38
+2014-01-01,2014,1,Cork City,Cork,2,7,0,9
+2014-01-01,2014,1,Cork County,Cork,76,14,1,91
+2014-01-01,2014,1,Donegal,Donegal,53,2,0,55
+2014-01-01,2014,1,Dublin City,Dublin,5,27,24,56
+2014-01-01,2014,1,Dún Laoghaire-Rathdown,Dublin,8,32,103,143
+2014-01-01,2014,1,Fingal,Dublin,8,44,1,53
+2014-01-01,2014,1,Galway City,Galway,1,2,3,6
+2014-01-01,2014,1,Galway County,Galway,60,3,2,65
+2014-01-01,2014,1,Kerry,Kerry,29,11,0,40
+2014-01-01,2014,1,Kildare,Kildare,25,33,0,58
+2014-01-01,2014,1,Kilkenny,Kilkenny,15,5,0,20
+2014-01-01,2014,1,Laois,Laois,10,4,10,24
+2014-01-01,2014,1,Leitrim,Leitrim,7,0,0,7
+2014-01-01,2014,1,Limerick,Limerick,24,2,1,27
+2014-01-01,2014,1,Longford,Longford,12,5,0,17
+2014-01-01,2014,1,Louth,Louth,23,2,2,27
+2014-01-01,2014,1,Mayo,Mayo,32,2,1,35
+2014-01-01,2014,1,Meath,Meath,28,11,0,39
+2014-01-01,2014,1,Monaghan,Monaghan,11,0,0,11
+2014-01-01,2014,1,Offaly,Offaly,13,1,0,14
+2014-01-01,2014,1,Roscommon,Roscommon,15,2,0,17
+2014-01-01,2014,1,Sligo,Sligo,9,0,0,9
+2014-01-01,2014,1,South Dublin,Dublin,3,46,0,49
+2014-01-01,2014,1,Tipperary,Tipperary,25,2,1,28
+2014-01-01,2014,1,Waterford,Waterford,13,7,0,20
+2014-01-01,2014,1,Westmeath,Westmeath,14,0,9,23
+2014-01-01,2014,1,Wexford,Wexford,28,9,0,37
+2014-01-01,2014,1,Wicklow,Wicklow,18,9,2,29
+2014-04-01,2014,2,Carlow,Carlow,4,14,0,18
+2014-04-01,2014,2,Cavan,Cavan,16,6,0,22
+2014-04-01,2014,2,Clare,Clare,34,0,0,34
+2014-04-01,2014,2,Cork City,Cork,11,12,4,27
+2014-04-01,2014,2,Cork County,Cork,88,21,4,113
+2014-04-01,2014,2,Donegal,Donegal,57,5,0,62
+2014-04-01,2014,2,Dublin City,Dublin,11,35,197,243
+2014-04-01,2014,2,Dún Laoghaire-Rathdown,Dublin,8,56,0,64
+2014-04-01,2014,2,Fingal,Dublin,12,61,1,74
+2014-04-01,2014,2,Galway City,Galway,1,3,14,18
+2014-04-01,2014,2,Galway County,Galway,54,3,2,59
+2014-04-01,2014,2,Kerry,Kerry,37,5,0,42
+2014-04-01,2014,2,Kildare,Kildare,22,43,0,65
+2014-04-01,2014,2,Kilkenny,Kilkenny,21,1,0,22
+2014-04-01,2014,2,Laois,Laois,12,1,2,15
+2014-04-01,2014,2,Leitrim,Leitrim,7,0,0,7
+2014-04-01,2014,2,Limerick,Limerick,31,4,4,39
+2014-04-01,2014,2,Longford,Longford,7,1,0,8
+2014-04-01,2014,2,Louth,Louth,19,10,0,29
+2014-04-01,2014,2,Mayo,Mayo,47,0,3,50
+2014-04-01,2014,2,Meath,Meath,35,14,4,53
+2014-04-01,2014,2,Monaghan,Monaghan,15,2,0,17
+2014-04-01,2014,2,Offaly,Offaly,11,0,0,11
+2014-04-01,2014,2,Roscommon,Roscommon,10,0,0,10
+2014-04-01,2014,2,Sligo,Sligo,20,0,1,21
+2014-04-01,2014,2,South Dublin,Dublin,6,53,1,60
+2014-04-01,2014,2,Tipperary,Tipperary,27,2,4,33
+2014-04-01,2014,2,Waterford,Waterford,15,0,0,15
+2014-04-01,2014,2,Westmeath,Westmeath,12,0,0,12
+2014-04-01,2014,2,Wexford,Wexford,37,2,0,39
+2014-04-01,2014,2,Wicklow,Wicklow,25,11,0,36
+2014-07-01,2014,3,Carlow,Carlow,16,5,0,21
+2014-07-01,2014,3,Cavan,Cavan,17,4,2,23
+2014-07-01,2014,3,Clare,Clare,31,12,2,45
+2014-07-01,2014,3,Cork City,Cork,7,13,13,33
+2014-07-01,2014,3,Cork County,Cork,87,24,0,111
+2014-07-01,2014,3,Donegal,Donegal,45,18,0,63
+2014-07-01,2014,3,Dublin City,Dublin,10,33,102,145
+2014-07-01,2014,3,Dún Laoghaire-Rathdown,Dublin,10,63,2,75
+2014-07-01,2014,3,Fingal,Dublin,19,123,10,152
+2014-07-01,2014,3,Galway City,Galway,3,3,6,12
+2014-07-01,2014,3,Galway County,Galway,67,4,1,72
+2014-07-01,2014,3,Kerry,Kerry,39,5,0,44
+2014-07-01,2014,3,Kildare,Kildare,17,58,0,75
+2014-07-01,2014,3,Kilkenny,Kilkenny,24,1,0,25
+2014-07-01,2014,3,Laois,Laois,13,2,0,15
+2014-07-01,2014,3,Leitrim,Leitrim,7,1,0,8
+2014-07-01,2014,3,Limerick,Limerick,28,9,1,38
+2014-07-01,2014,3,Longford,Longford,9,6,0,15
+2014-07-01,2014,3,Louth,Louth,17,12,17,46
+2014-07-01,2014,3,Mayo,Mayo,43,2,0,45
+2014-07-01,2014,3,Meath,Meath,35,26,0,61
+2014-07-01,2014,3,Monaghan,Monaghan,21,0,0,21
+2014-07-01,2014,3,Offaly,Offaly,16,5,1,22
+2014-07-01,2014,3,Roscommon,Roscommon,15,2,0,17
+2014-07-01,2014,3,Sligo,Sligo,12,0,0,12
+2014-07-01,2014,3,South Dublin,Dublin,6,43,11,60
+2014-07-01,2014,3,Tipperary,Tipperary,32,1,1,34
+2014-07-01,2014,3,Waterford,Waterford,10,1,1,12
+2014-07-01,2014,3,Westmeath,Westmeath,15,0,0,15
+2014-07-01,2014,3,Wexford,Wexford,40,11,0,51
+2014-07-01,2014,3,Wicklow,Wicklow,17,19,0,36
+2014-10-01,2014,4,Carlow,Carlow,10,2,0,12
+2014-10-01,2014,4,Cavan,Cavan,30,2,0,32
+2014-10-01,2014,4,Clare,Clare,28,15,1,44
+2014-10-01,2014,4,Cork City,Cork,12,8,0,20
+2014-10-01,2014,4,Cork County,Cork,112,41,4,157
+2014-10-01,2014,4,Donegal,Donegal,74,2,0,76
+2014-10-01,2014,4,Dublin City,Dublin,10,33,59,102
+2014-10-01,2014,4,Dún Laoghaire-Rathdown,Dublin,16,75,93,184
+2014-10-01,2014,4,Fingal,Dublin,13,165,0,178
+2014-10-01,2014,4,Galway City,Galway,3,4,4,11
+2014-10-01,2014,4,Galway County,Galway,64,1,2,67
+2014-10-01,2014,4,Kerry,Kerry,42,8,2,52
+2014-10-01,2014,4,Kildare,Kildare,32,70,0,102
+2014-10-01,2014,4,Kilkenny,Kilkenny,34,1,1,36
+2014-10-01,2014,4,Laois,Laois,21,4,0,25
+2014-10-01,2014,4,Leitrim,Leitrim,14,0,0,14
+2014-10-01,2014,4,Limerick,Limerick,20,7,1,28
+2014-10-01,2014,4,Longford,Longford,8,4,2,14
+2014-10-01,2014,4,Louth,Louth,18,25,1,44
+2014-10-01,2014,4,Mayo,Mayo,50,1,0,51
+2014-10-01,2014,4,Meath,Meath,46,25,0,71
+2014-10-01,2014,4,Monaghan,Monaghan,16,5,2,23
+2014-10-01,2014,4,Offaly,Offaly,15,5,0,20
+2014-10-01,2014,4,Roscommon,Roscommon,23,0,0,23
+2014-10-01,2014,4,Sligo,Sligo,18,0,0,18
+2014-10-01,2014,4,South Dublin,Dublin,9,60,1,70
+2014-10-01,2014,4,Tipperary,Tipperary,37,1,0,38
+2014-10-01,2014,4,Waterford,Waterford,24,8,2,34
+2014-10-01,2014,4,Westmeath,Westmeath,27,6,1,34
+2014-10-01,2014,4,Wexford,Wexford,57,11,0,68
+2014-10-01,2014,4,Wicklow,Wicklow,27,26,1,54
+2015-01-01,2015,1,Carlow,Carlow,10,7,0,17
+2015-01-01,2015,1,Cavan,Cavan,13,4,0,17
+2015-01-01,2015,1,Clare,Clare,20,2,0,22
+2015-01-01,2015,1,Cork City,Cork,7,15,8,30
+2015-01-01,2015,1,Cork County,Cork,71,35,2,108
+2015-01-01,2015,1,Donegal,Donegal,45,3,3,51
+2015-01-01,2015,1,Dublin City,Dublin,9,63,60,132
+2015-01-01,2015,1,Dún Laoghaire-Rathdown,Dublin,9,43,11,63
+2015-01-01,2015,1,Fingal,Dublin,13,164,3,180
+2015-01-01,2015,1,Galway City,Galway,6,2,2,10
+2015-01-01,2015,1,Galway County,Galway,59,3,1,63
+2015-01-01,2015,1,Kerry,Kerry,24,6,0,30
+2015-01-01,2015,1,Kildare,Kildare,28,79,0,107
+2015-01-01,2015,1,Kilkenny,Kilkenny,17,1,0,18
+2015-01-01,2015,1,Laois,Laois,14,2,0,16
+2015-01-01,2015,1,Leitrim,Leitrim,11,0,0,11
+2015-01-01,2015,1,Limerick,Limerick,29,5,2,36
+2015-01-01,2015,1,Longford,Longford,4,2,0,6
+2015-01-01,2015,1,Louth,Louth,22,45,0,67
+2015-01-01,2015,1,Mayo,Mayo,33,2,1,36
+2015-01-01,2015,1,Meath,Meath,33,20,0,53
+2015-01-01,2015,1,Monaghan,Monaghan,13,8,0,21
+2015-01-01,2015,1,Offaly,Offaly,8,9,0,17
+2015-01-01,2015,1,Roscommon,Roscommon,9,1,0,10
+2015-01-01,2015,1,Sligo,Sligo,12,4,0,16
+2015-01-01,2015,1,South Dublin,Dublin,12,56,2,70
+2015-01-01,2015,1,Tipperary,Tipperary,31,4,1,36
+2015-01-01,2015,1,Waterford,Waterford,11,2,4,17
+2015-01-01,2015,1,Westmeath,Westmeath,11,0,0,11
+2015-01-01,2015,1,Wexford,Wexford,45,4,0,49
+2015-01-01,2015,1,Wicklow,Wicklow,30,15,6,51
+2015-04-01,2015,2,Carlow,Carlow,13,2,0,15
+2015-04-01,2015,2,Cavan,Cavan,11,1,0,12
+2015-04-01,2015,2,Clare,Clare,38,1,0,39
+2015-04-01,2015,2,Cork City,Cork,5,27,4,36
+2015-04-01,2015,2,Cork County,Cork,97,42,2,141
+2015-04-01,2015,2,Donegal,Donegal,51,14,2,67
+2015-04-01,2015,2,Dublin City,Dublin,16,36,43,95
+2015-04-01,2015,2,Dún Laoghaire-Rathdown,Dublin,8,37,9,54
+2015-04-01,2015,2,Fingal,Dublin,13,190,36,239
+2015-04-01,2015,2,Galway City,Galway,2,4,9,15
+2015-04-01,2015,2,Galway County,Galway,57,15,2,74
+2015-04-01,2015,2,Kerry,Kerry,38,2,0,40
+2015-04-01,2015,2,Kildare,Kildare,28,106,11,145
+2015-04-01,2015,2,Kilkenny,Kilkenny,22,1,0,23
+2015-04-01,2015,2,Laois,Laois,14,4,3,21
+2015-04-01,2015,2,Leitrim,Leitrim,10,0,0,10
+2015-04-01,2015,2,Limerick,Limerick,23,8,2,33
+2015-04-01,2015,2,Longford,Longford,6,13,0,19
+2015-04-01,2015,2,Louth,Louth,16,9,2,27
+2015-04-01,2015,2,Mayo,Mayo,39,2,3,44
+2015-04-01,2015,2,Meath,Meath,36,40,2,78
+2015-04-01,2015,2,Monaghan,Monaghan,22,4,0,26
+2015-04-01,2015,2,Offaly,Offaly,20,1,0,21
+2015-04-01,2015,2,Roscommon,Roscommon,18,0,6,24
+2015-04-01,2015,2,Sligo,Sligo,8,1,0,9
+2015-04-01,2015,2,South Dublin,Dublin,8,35,7,50
+2015-04-01,2015,2,Tipperary,Tipperary,29,4,5,38
+2015-04-01,2015,2,Waterford,Waterford,18,21,3,42
+2015-04-01,2015,2,Westmeath,Westmeath,10,4,6,20
+2015-04-01,2015,2,Wexford,Wexford,37,14,2,53
+2015-04-01,2015,2,Wicklow,Wicklow,22,36,2,60
+2015-07-01,2015,3,Carlow,Carlow,20,8,6,34
+2015-07-01,2015,3,Cavan,Cavan,19,0,5,24
+2015-07-01,2015,3,Clare,Clare,27,6,1,34
+2015-07-01,2015,3,Cork City,Cork,7,26,0,33
+2015-07-01,2015,3,Cork County,Cork,103,52,7,162
+2015-07-01,2015,3,Donegal,Donegal,39,18,1,58
+2015-07-01,2015,3,Dublin City,Dublin,13,22,77,112
+2015-07-01,2015,3,Dún Laoghaire-Rathdown,Dublin,11,73,8,92
+2015-07-01,2015,3,Fingal,Dublin,16,231,16,263
+2015-07-01,2015,3,Galway City,Galway,4,6,4,14
+2015-07-01,2015,3,Galway County,Galway,72,19,8,99
+2015-07-01,2015,3,Kerry,Kerry,47,10,0,57
+2015-07-01,2015,3,Kildare,Kildare,33,127,3,163
+2015-07-01,2015,3,Kilkenny,Kilkenny,29,2,2,33
+2015-07-01,2015,3,Laois,Laois,17,8,0,25
+2015-07-01,2015,3,Leitrim,Leitrim,12,5,0,17
+2015-07-01,2015,3,Limerick,Limerick,28,13,23,64
+2015-07-01,2015,3,Longford,Longford,8,1,4,13
+2015-07-01,2015,3,Louth,Louth,17,13,0,30
+2015-07-01,2015,3,Mayo,Mayo,52,7,6,65
+2015-07-01,2015,3,Meath,Meath,43,41,4,88
+2015-07-01,2015,3,Monaghan,Monaghan,28,0,0,28
+2015-07-01,2015,3,Offaly,Offaly,32,17,5,54
+2015-07-01,2015,3,Roscommon,Roscommon,16,0,4,20
+2015-07-01,2015,3,Sligo,Sligo,21,1,0,22
+2015-07-01,2015,3,South Dublin,Dublin,4,92,0,96
+2015-07-01,2015,3,Tipperary,Tipperary,37,3,4,44
+2015-07-01,2015,3,Waterford,Waterford,23,12,59,94
+2015-07-01,2015,3,Westmeath,Westmeath,22,3,1,26
+2015-07-01,2015,3,Wexford,Wexford,49,18,0,67
+2015-07-01,2015,3,Wicklow,Wicklow,30,65,7,102
+2015-10-01,2015,4,Carlow,Carlow,17,16,0,33
+2015-10-01,2015,4,Cavan,Cavan,28,10,0,38
+2015-10-01,2015,4,Clare,Clare,30,20,1,51
+2015-10-01,2015,4,Cork City,Cork,12,57,24,93
+2015-10-01,2015,4,Cork County,Cork,124,50,1,175
+2015-10-01,2015,4,Donegal,Donegal,62,7,0,69
+2015-10-01,2015,4,Dublin City,Dublin,8,75,63,146
+2015-10-01,2015,4,Dún Laoghaire-Rathdown,Dublin,14,66,6,86
+2015-10-01,2015,4,Fingal,Dublin,27,321,1,349
+2015-10-01,2015,4,Galway City,Galway,4,1,7,12
+2015-10-01,2015,4,Galway County,Galway,93,9,0,102
+2015-10-01,2015,4,Kerry,Kerry,49,16,0,65
+2015-10-01,2015,4,Kildare,Kildare,35,124,3,162
+2015-10-01,2015,4,Kilkenny,Kilkenny,26,10,0,36
+2015-10-01,2015,4,Laois,Laois,11,7,4,22
+2015-10-01,2015,4,Leitrim,Leitrim,14,3,0,17
+2015-10-01,2015,4,Limerick,Limerick,41,28,10,79
+2015-10-01,2015,4,Longford,Longford,8,1,3,12
+2015-10-01,2015,4,Louth,Louth,20,24,3,47
+2015-10-01,2015,4,Mayo,Mayo,44,7,0,51
+2015-10-01,2015,4,Meath,Meath,58,45,3,106
+2015-10-01,2015,4,Monaghan,Monaghan,26,18,0,44
+2015-10-01,2015,4,Offaly,Offaly,19,0,1,20
+2015-10-01,2015,4,Roscommon,Roscommon,16,0,0,16
+2015-10-01,2015,4,Sligo,Sligo,17,5,5,27
+2015-10-01,2015,4,South Dublin,Dublin,12,73,5,90
+2015-10-01,2015,4,Tipperary,Tipperary,42,9,2,53
+2015-10-01,2015,4,Waterford,Waterford,29,11,4,44
+2015-10-01,2015,4,Westmeath,Westmeath,22,4,2,28
+2015-10-01,2015,4,Wexford,Wexford,48,43,1,92
+2015-10-01,2015,4,Wicklow,Wicklow,23,55,2,80
+2016-01-01,2016,1,Carlow,Carlow,10,5,0,15
+2016-01-01,2016,1,Cavan,Cavan,17,0,3,20
+2016-01-01,2016,1,Clare,Clare,27,6,4,37
+2016-01-01,2016,1,Cork City,Cork,5,46,16,67
+2016-01-01,2016,1,Cork County,Cork,73,53,3,129
+2016-01-01,2016,1,Donegal,Donegal,52,4,1,57
+2016-01-01,2016,1,Dublin City,Dublin,10,92,73,175
+2016-01-01,2016,1,Dún Laoghaire-Rathdown,Dublin,14,99,163,276
+2016-01-01,2016,1,Fingal,Dublin,28,236,13,277
+2016-01-01,2016,1,Galway City,Galway,3,3,13,19
+2016-01-01,2016,1,Galway County,Galway,69,8,1,78
+2016-01-01,2016,1,Kerry,Kerry,31,7,4,42
+2016-01-01,2016,1,Kildare,Kildare,22,97,0,119
+2016-01-01,2016,1,Kilkenny,Kilkenny,21,1,0,22
+2016-01-01,2016,1,Laois,Laois,15,10,0,25
+2016-01-01,2016,1,Leitrim,Leitrim,5,1,3,9
+2016-01-01,2016,1,Limerick,Limerick,20,35,3,58
+2016-01-01,2016,1,Longford,Longford,11,4,0,15
+2016-01-01,2016,1,Louth,Louth,11,22,4,37
+2016-01-01,2016,1,Mayo,Mayo,33,7,0,40
+2016-01-01,2016,1,Meath,Meath,37,51,0,88
+2016-01-01,2016,1,Monaghan,Monaghan,15,1,3,19
+2016-01-01,2016,1,Offaly,Offaly,14,1,3,18
+2016-01-01,2016,1,Roscommon,Roscommon,14,0,0,14
+2016-01-01,2016,1,Sligo,Sligo,13,0,0,13
+2016-01-01,2016,1,South Dublin,Dublin,7,54,1,62
+2016-01-01,2016,1,Tipperary,Tipperary,24,5,5,34
+2016-01-01,2016,1,Waterford,Waterford,12,23,2,37
+2016-01-01,2016,1,Westmeath,Westmeath,15,6,3,24
+2016-01-01,2016,1,Wexford,Wexford,36,21,0,57
+2016-01-01,2016,1,Wicklow,Wicklow,22,28,3,53
+2016-04-01,2016,2,Carlow,Carlow,12,5,0,17
+2016-04-01,2016,2,Cavan,Cavan,26,21,0,47
+2016-04-01,2016,2,Clare,Clare,30,18,0,48
+2016-04-01,2016,2,Cork City,Cork,7,54,6,67
+2016-04-01,2016,2,Cork County,Cork,105,53,3,161
+2016-04-01,2016,2,Donegal,Donegal,60,22,0,82
+2016-04-01,2016,2,Dublin City,Dublin,8,153,72,233
+2016-04-01,2016,2,Dún Laoghaire-Rathdown,Dublin,16,123,14,153
+2016-04-01,2016,2,Fingal,Dublin,15,256,96,367
+2016-04-01,2016,2,Galway City,Galway,3,13,11,27
+2016-04-01,2016,2,Galway County,Galway,80,24,3,107
+2016-04-01,2016,2,Kerry,Kerry,46,15,6,67
+2016-04-01,2016,2,Kildare,Kildare,31,119,2,152
+2016-04-01,2016,2,Kilkenny,Kilkenny,28,6,4,38
+2016-04-01,2016,2,Laois,Laois,20,7,0,27
+2016-04-01,2016,2,Leitrim,Leitrim,12,4,2,18
+2016-04-01,2016,2,Limerick,Limerick,28,28,7,63
+2016-04-01,2016,2,Longford,Longford,6,3,6,15
+2016-04-01,2016,2,Louth,Louth,14,40,4,58
+2016-04-01,2016,2,Mayo,Mayo,49,0,0,49
+2016-04-01,2016,2,Meath,Meath,51,89,3,143
+2016-04-01,2016,2,Monaghan,Monaghan,17,2,1,20
+2016-04-01,2016,2,Offaly,Offaly,17,0,1,18
+2016-04-01,2016,2,Roscommon,Roscommon,17,9,1,27
+2016-04-01,2016,2,Sligo,Sligo,21,0,0,21
+2016-04-01,2016,2,South Dublin,Dublin,13,74,0,87
+2016-04-01,2016,2,Tipperary,Tipperary,38,4,1,43
+2016-04-01,2016,2,Waterford,Waterford,12,15,3,30
+2016-04-01,2016,2,Westmeath,Westmeath,18,3,0,21
+2016-04-01,2016,2,Wexford,Wexford,54,27,1,82
+2016-04-01,2016,2,Wicklow,Wicklow,18,61,1,80
+2016-07-01,2016,3,Carlow,Carlow,11,13,0,24
+2016-07-01,2016,3,Cavan,Cavan,35,5,3,43
+2016-07-01,2016,3,Clare,Clare,37,16,2,55
+2016-07-01,2016,3,Cork City,Cork,12,36,6,54
+2016-07-01,2016,3,Cork County,Cork,128,60,9,197
+2016-07-01,2016,3,Donegal,Donegal,61,9,3,73
+2016-07-01,2016,3,Dublin City,Dublin,11,140,100,251
+2016-07-01,2016,3,Dún Laoghaire-Rathdown,Dublin,17,127,78,222
+2016-07-01,2016,3,Fingal,Dublin,22,209,1,232
+2016-07-01,2016,3,Galway City,Galway,3,30,4,37
+2016-07-01,2016,3,Galway County,Galway,78,18,6,102
+2016-07-01,2016,3,Kerry,Kerry,57,20,1,78
+2016-07-01,2016,3,Kildare,Kildare,35,106,0,141
+2016-07-01,2016,3,Kilkenny,Kilkenny,29,16,2,47
+2016-07-01,2016,3,Laois,Laois,13,5,3,21
+2016-07-01,2016,3,Leitrim,Leitrim,10,2,2,14
+2016-07-01,2016,3,Limerick,Limerick,29,28,1,58
+2016-07-01,2016,3,Longford,Longford,12,0,1,13
+2016-07-01,2016,3,Louth,Louth,17,19,3,39
+2016-07-01,2016,3,Mayo,Mayo,57,10,0,67
+2016-07-01,2016,3,Meath,Meath,61,111,14,186
+2016-07-01,2016,3,Monaghan,Monaghan,19,0,2,21
+2016-07-01,2016,3,Offaly,Offaly,18,1,0,19
+2016-07-01,2016,3,Roscommon,Roscommon,18,3,3,24
+2016-07-01,2016,3,Sligo,Sligo,15,5,11,31
+2016-07-01,2016,3,South Dublin,Dublin,9,121,0,130
+2016-07-01,2016,3,Tipperary,Tipperary,38,5,4,47
+2016-07-01,2016,3,Waterford,Waterford,15,34,2,51
+2016-07-01,2016,3,Westmeath,Westmeath,24,6,0,30
+2016-07-01,2016,3,Wexford,Wexford,50,6,0,56
+2016-07-01,2016,3,Wicklow,Wicklow,29,55,3,87
+2016-10-01,2016,4,Carlow,Carlow,17,9,0,26
+2016-10-01,2016,4,Cavan,Cavan,31,4,0,35
+2016-10-01,2016,4,Clare,Clare,52,33,0,85
+2016-10-01,2016,4,Cork City,Cork,7,68,11,86
+2016-10-01,2016,4,Cork County,Cork,120,51,10,181
+2016-10-01,2016,4,Donegal,Donegal,64,8,0,72
+2016-10-01,2016,4,Dublin City,Dublin,16,153,54,223
+2016-10-01,2016,4,Dún Laoghaire-Rathdown,Dublin,20,131,166,317
+2016-10-01,2016,4,Fingal,Dublin,17,338,0,355
+2016-10-01,2016,4,Galway City,Galway,4,23,3,30
+2016-10-01,2016,4,Galway County,Galway,87,9,5,101
+2016-10-01,2016,4,Kerry,Kerry,50,12,0,62
+2016-10-01,2016,4,Kildare,Kildare,41,175,3,219
+2016-10-01,2016,4,Kilkenny,Kilkenny,35,11,1,47
+2016-10-01,2016,4,Laois,Laois,16,11,0,27
+2016-10-01,2016,4,Leitrim,Leitrim,15,1,1,17
+2016-10-01,2016,4,Limerick,Limerick,44,40,1,85
+2016-10-01,2016,4,Longford,Longford,13,1,2,16
+2016-10-01,2016,4,Louth,Louth,26,38,1,65
+2016-10-01,2016,4,Mayo,Mayo,71,18,0,89
+2016-10-01,2016,4,Meath,Meath,58,120,4,182
+2016-10-01,2016,4,Monaghan,Monaghan,18,8,2,28
+2016-10-01,2016,4,Offaly,Offaly,18,11,1,30
+2016-10-01,2016,4,Roscommon,Roscommon,13,4,0,17
+2016-10-01,2016,4,Sligo,Sligo,18,4,0,22
+2016-10-01,2016,4,South Dublin,Dublin,13,178,0,191
+2016-10-01,2016,4,Tipperary,Tipperary,30,2,2,34
+2016-10-01,2016,4,Waterford,Waterford,29,66,1,96
+2016-10-01,2016,4,Westmeath,Westmeath,22,7,1,30
+2016-10-01,2016,4,Wexford,Wexford,58,8,0,66
+2016-10-01,2016,4,Wicklow,Wicklow,36,96,0,132
+2017-01-01,2017,1,Carlow,Carlow,9,7,0,16
+2017-01-01,2017,1,Cavan,Cavan,20,5,10,35
+2017-01-01,2017,1,Clare,Clare,35,23,0,58
+2017-01-01,2017,1,Cork City,Cork,12,83,0,95
+2017-01-01,2017,1,Cork County,Cork,100,71,15,186
+2017-01-01,2017,1,Donegal,Donegal,62,13,0,75
+2017-01-01,2017,1,Dublin City,Dublin,14,124,82,220
+2017-01-01,2017,1,Dún Laoghaire-Rathdown,Dublin,14,103,257,374
+2017-01-01,2017,1,Fingal,Dublin,21,256,14,291
+2017-01-01,2017,1,Galway City,Galway,4,18,14,36
+2017-01-01,2017,1,Galway County,Galway,76,16,19,111
+2017-01-01,2017,1,Kerry,Kerry,42,5,7,54
+2017-01-01,2017,1,Kildare,Kildare,35,154,4,193
+2017-01-01,2017,1,Kilkenny,Kilkenny,35,7,0,42
+2017-01-01,2017,1,Laois,Laois,24,4,0,28
+2017-01-01,2017,1,Leitrim,Leitrim,7,5,1,13
+2017-01-01,2017,1,Limerick,Limerick,37,32,7,76
+2017-01-01,2017,1,Longford,Longford,6,1,2,9
+2017-01-01,2017,1,Louth,Louth,19,56,0,75
+2017-01-01,2017,1,Mayo,Mayo,26,9,2,37
+2017-01-01,2017,1,Meath,Meath,34,131,11,176
+2017-01-01,2017,1,Monaghan,Monaghan,20,0,2,22
+2017-01-01,2017,1,Offaly,Offaly,14,16,0,30
+2017-01-01,2017,1,Roscommon,Roscommon,11,3,3,17
+2017-01-01,2017,1,Sligo,Sligo,17,0,3,20
+2017-01-01,2017,1,South Dublin,Dublin,11,138,0,149
+2017-01-01,2017,1,Tipperary,Tipperary,30,1,2,33
+2017-01-01,2017,1,Waterford,Waterford,29,23,7,59
+2017-01-01,2017,1,Westmeath,Westmeath,15,6,1,22
+2017-01-01,2017,1,Wexford,Wexford,53,34,2,89
+2017-01-01,2017,1,Wicklow,Wicklow,33,65,1,99
+2017-04-01,2017,2,Carlow,Carlow,13,13,0,26
+2017-04-01,2017,2,Cavan,Cavan,19,8,11,38
+2017-04-01,2017,2,Clare,Clare,30,19,0,49
+2017-04-01,2017,2,Cork City,Cork,13,58,5,76
+2017-04-01,2017,2,Cork County,Cork,104,114,20,238
+2017-04-01,2017,2,Donegal,Donegal,59,25,9,93
+2017-04-01,2017,2,Dublin City,Dublin,19,134,165,318
+2017-04-01,2017,2,Dún Laoghaire-Rathdown,Dublin,22,171,153,346
+2017-04-01,2017,2,Fingal,Dublin,23,309,11,343
+2017-04-01,2017,2,Galway City,Galway,4,33,0,37
+2017-04-01,2017,2,Galway County,Galway,81,18,3,102
+2017-04-01,2017,2,Kerry,Kerry,62,4,13,79
+2017-04-01,2017,2,Kildare,Kildare,38,167,10,215
+2017-04-01,2017,2,Kilkenny,Kilkenny,35,1,2,38
+2017-04-01,2017,2,Laois,Laois,20,6,0,26
+2017-04-01,2017,2,Leitrim,Leitrim,7,10,5,22
+2017-04-01,2017,2,Limerick,Limerick,37,48,3,88
+2017-04-01,2017,2,Longford,Longford,12,1,5,18
+2017-04-01,2017,2,Louth,Louth,21,41,0,62
+2017-04-01,2017,2,Mayo,Mayo,67,5,0,72
+2017-04-01,2017,2,Meath,Meath,65,164,0,229
+2017-04-01,2017,2,Monaghan,Monaghan,18,18,2,38
+2017-04-01,2017,2,Offaly,Offaly,21,13,0,34
+2017-04-01,2017,2,Roscommon,Roscommon,14,4,0,18
+2017-04-01,2017,2,Sligo,Sligo,20,4,0,24
+2017-04-01,2017,2,South Dublin,Dublin,22,210,16,248
+2017-04-01,2017,2,Tipperary,Tipperary,36,3,8,47
+2017-04-01,2017,2,Waterford,Waterford,31,39,2,72
+2017-04-01,2017,2,Westmeath,Westmeath,20,9,0,29
+2017-04-01,2017,2,Wexford,Wexford,50,31,0,81
+2017-04-01,2017,2,Wicklow,Wicklow,40,86,1,127
+2017-07-01,2017,3,Carlow,Carlow,13,16,0,29
+2017-07-01,2017,3,Cavan,Cavan,22,4,1,27
+2017-07-01,2017,3,Clare,Clare,43,39,2,84
+2017-07-01,2017,3,Cork City,Cork,13,73,2,88
+2017-07-01,2017,3,Cork County,Cork,145,75,17,237
+2017-07-01,2017,3,Donegal,Donegal,68,27,0,95
+2017-07-01,2017,3,Dublin City,Dublin,24,224,277,525
+2017-07-01,2017,3,Dún Laoghaire-Rathdown,Dublin,14,110,55,179
+2017-07-01,2017,3,Fingal,Dublin,25,360,183,568
+2017-07-01,2017,3,Galway City,Galway,4,27,11,42
+2017-07-01,2017,3,Galway County,Galway,93,14,9,116
+2017-07-01,2017,3,Kerry,Kerry,54,29,1,84
+2017-07-01,2017,3,Kildare,Kildare,46,203,11,260
+2017-07-01,2017,3,Kilkenny,Kilkenny,46,5,5,56
+2017-07-01,2017,3,Laois,Laois,20,4,0,24
+2017-07-01,2017,3,Leitrim,Leitrim,18,3,2,23
+2017-07-01,2017,3,Limerick,Limerick,44,46,5,95
+2017-07-01,2017,3,Longford,Longford,13,8,2,23
+2017-07-01,2017,3,Louth,Louth,31,81,2,114
+2017-07-01,2017,3,Mayo,Mayo,48,5,6,59
+2017-07-01,2017,3,Meath,Meath,65,213,3,281
+2017-07-01,2017,3,Monaghan,Monaghan,22,13,4,39
+2017-07-01,2017,3,Offaly,Offaly,25,10,1,36
+2017-07-01,2017,3,Roscommon,Roscommon,21,2,1,24
+2017-07-01,2017,3,Sligo,Sligo,22,11,0,33
+2017-07-01,2017,3,South Dublin,Dublin,7,228,0,235
+2017-07-01,2017,3,Tipperary,Tipperary,35,10,0,45
+2017-07-01,2017,3,Waterford,Waterford,13,37,1,51
+2017-07-01,2017,3,Westmeath,Westmeath,32,7,2,41
+2017-07-01,2017,3,Wexford,Wexford,51,34,1,86
+2017-07-01,2017,3,Wicklow,Wicklow,30,79,7,116
+2017-10-01,2017,4,Carlow,Carlow,15,11,1,27
+2017-10-01,2017,4,Cavan,Cavan,30,7,1,38
+2017-10-01,2017,4,Clare,Clare,32,20,9,61
+2017-10-01,2017,4,Cork City,Cork,19,117,4,140
+2017-10-01,2017,4,Cork County,Cork,146,163,3,312
+2017-10-01,2017,4,Donegal,Donegal,73,25,1,99
+2017-10-01,2017,4,Dublin City,Dublin,22,312,151,485
+2017-10-01,2017,4,Dún Laoghaire-Rathdown,Dublin,24,164,99,287
+2017-10-01,2017,4,Fingal,Dublin,18,370,234,622
+2017-10-01,2017,4,Galway City,Galway,8,19,4,31
+2017-10-01,2017,4,Galway County,Galway,109,40,5,154
+2017-10-01,2017,4,Kerry,Kerry,52,28,6,86
+2017-10-01,2017,4,Kildare,Kildare,50,266,0,316
+2017-10-01,2017,4,Kilkenny,Kilkenny,41,11,6,58
+2017-10-01,2017,4,Laois,Laois,32,5,2,39
+2017-10-01,2017,4,Leitrim,Leitrim,11,5,1,17
+2017-10-01,2017,4,Limerick,Limerick,45,164,0,209
+2017-10-01,2017,4,Longford,Longford,12,11,2,25
+2017-10-01,2017,4,Louth,Louth,29,86,5,120
+2017-10-01,2017,4,Mayo,Mayo,49,16,7,72
+2017-10-01,2017,4,Meath,Meath,85,316,1,402
+2017-10-01,2017,4,Monaghan,Monaghan,34,15,0,49
+2017-10-01,2017,4,Offaly,Offaly,18,14,0,32
+2017-10-01,2017,4,Roscommon,Roscommon,25,16,0,41
+2017-10-01,2017,4,Sligo,Sligo,26,21,0,47
+2017-10-01,2017,4,South Dublin,Dublin,15,277,55,347
+2017-10-01,2017,4,Tipperary,Tipperary,46,9,2,57
+2017-10-01,2017,4,Waterford,Waterford,29,51,15,95
+2017-10-01,2017,4,Westmeath,Westmeath,32,7,1,40
+2017-10-01,2017,4,Wexford,Wexford,59,24,3,86
+2017-10-01,2017,4,Wicklow,Wicklow,29,94,13,136
+2018-01-01,2018,1,Carlow,Carlow,13,31,3,47
+2018-01-01,2018,1,Cavan,Cavan,27,8,0,35
+2018-01-01,2018,1,Clare,Clare,40,15,0,55
+2018-01-01,2018,1,Cork City,Cork,13,100,7,120
+2018-01-01,2018,1,Cork County,Cork,129,74,20,223
+2018-01-01,2018,1,Donegal,Donegal,73,13,0,86
+2018-01-01,2018,1,Dublin City,Dublin,15,147,166,328
+2018-01-01,2018,1,Dún Laoghaire-Rathdown,Dublin,13,114,85,212
+2018-01-01,2018,1,Fingal,Dublin,8,295,107,410
+2018-01-01,2018,1,Galway City,Galway,4,23,3,30
+2018-01-01,2018,1,Galway County,Galway,81,27,4,112
+2018-01-01,2018,1,Kerry,Kerry,48,34,10,92
+2018-01-01,2018,1,Kildare,Kildare,29,209,8,246
+2018-01-01,2018,1,Kilkenny,Kilkenny,28,1,0,29
+2018-01-01,2018,1,Laois,Laois,23,9,2,34
+2018-01-01,2018,1,Leitrim,Leitrim,9,4,1,14
+2018-01-01,2018,1,Limerick,Limerick,32,89,4,125
+2018-01-01,2018,1,Longford,Longford,14,0,0,14
+2018-01-01,2018,1,Louth,Louth,24,96,5,125
+2018-01-01,2018,1,Mayo,Mayo,46,20,3,69
+2018-01-01,2018,1,Meath,Meath,52,238,2,292
+2018-01-01,2018,1,Monaghan,Monaghan,22,1,1,24
+2018-01-01,2018,1,Offaly,Offaly,16,10,0,26
+2018-01-01,2018,1,Roscommon,Roscommon,17,8,5,30
+2018-01-01,2018,1,Sligo,Sligo,16,15,0,31
+2018-01-01,2018,1,South Dublin,Dublin,5,227,10,242
+2018-01-01,2018,1,Tipperary,Tipperary,25,3,10,38
+2018-01-01,2018,1,Waterford,Waterford,23,44,0,67
+2018-01-01,2018,1,Westmeath,Westmeath,28,3,2,33
+2018-01-01,2018,1,Wexford,Wexford,61,37,5,103
+2018-01-01,2018,1,Wicklow,Wicklow,24,110,4,138
+2018-04-01,2018,2,Carlow,Carlow,21,23,0,44
+2018-04-01,2018,2,Cavan,Cavan,23,11,5,39
+2018-04-01,2018,2,Clare,Clare,34,19,0,53
+2018-04-01,2018,2,Cork City,Cork,20,71,25,116
+2018-04-01,2018,2,Cork County,Cork,153,145,26,324
+2018-04-01,2018,2,Donegal,Donegal,76,13,1,90
+2018-04-01,2018,2,Dublin City,Dublin,10,184,114,308
+2018-04-01,2018,2,Dún Laoghaire-Rathdown,Dublin,16,177,155,348
+2018-04-01,2018,2,Fingal,Dublin,28,593,44,665
+2018-04-01,2018,2,Galway City,Galway,4,32,5,41
+2018-04-01,2018,2,Galway County,Galway,102,20,9,131
+2018-04-01,2018,2,Kerry,Kerry,44,32,3,79
+2018-04-01,2018,2,Kildare,Kildare,39,218,14,271
+2018-04-01,2018,2,Kilkenny,Kilkenny,33,15,3,51
+2018-04-01,2018,2,Laois,Laois,28,62,1,91
+2018-04-01,2018,2,Leitrim,Leitrim,12,1,0,13
+2018-04-01,2018,2,Limerick,Limerick,54,72,11,137
+2018-04-01,2018,2,Longford,Longford,11,4,0,15
+2018-04-01,2018,2,Louth,Louth,30,107,11,148
+2018-04-01,2018,2,Mayo,Mayo,57,13,0,70
+2018-04-01,2018,2,Meath,Meath,62,263,14,339
+2018-04-01,2018,2,Monaghan,Monaghan,29,9,3,41
+2018-04-01,2018,2,Offaly,Offaly,19,1,0,20
+2018-04-01,2018,2,Roscommon,Roscommon,23,6,2,31
+2018-04-01,2018,2,Sligo,Sligo,19,17,0,36
+2018-04-01,2018,2,South Dublin,Dublin,9,450,7,466
+2018-04-01,2018,2,Tipperary,Tipperary,41,3,0,44
+2018-04-01,2018,2,Waterford,Waterford,29,49,0,78
+2018-04-01,2018,2,Westmeath,Westmeath,27,0,0,27
+2018-04-01,2018,2,Wexford,Wexford,59,50,6,115
+2018-04-01,2018,2,Wicklow,Wicklow,29,90,1,120
+2018-07-01,2018,3,Carlow,Carlow,13,26,1,40
+2018-07-01,2018,3,Cavan,Cavan,24,13,0,37
+2018-07-01,2018,3,Clare,Clare,49,24,2,75
+2018-07-01,2018,3,Cork City,Cork,13,106,37,156
+2018-07-01,2018,3,Cork County,Cork,127,150,14,291
+2018-07-01,2018,3,Donegal,Donegal,86,30,8,124
+2018-07-01,2018,3,Dublin City,Dublin,22,231,281,534
+2018-07-01,2018,3,Dún Laoghaire-Rathdown,Dublin,25,167,175,367
+2018-07-01,2018,3,Fingal,Dublin,22,492,0,514
+2018-07-01,2018,3,Galway City,Galway,8,18,0,26
+2018-07-01,2018,3,Galway County,Galway,101,19,2,122
+2018-07-01,2018,3,Kerry,Kerry,62,50,5,117
+2018-07-01,2018,3,Kildare,Kildare,45,274,7,326
+2018-07-01,2018,3,Kilkenny,Kilkenny,31,7,14,52
+2018-07-01,2018,3,Laois,Laois,30,20,2,52
+2018-07-01,2018,3,Leitrim,Leitrim,9,9,0,18
+2018-07-01,2018,3,Limerick,Limerick,45,56,8,109
+2018-07-01,2018,3,Longford,Longford,7,4,0,11
+2018-07-01,2018,3,Louth,Louth,37,97,0,134
+2018-07-01,2018,3,Mayo,Mayo,61,20,0,81
+2018-07-01,2018,3,Meath,Meath,72,320,2,394
+2018-07-01,2018,3,Monaghan,Monaghan,30,2,0,32
+2018-07-01,2018,3,Offaly,Offaly,20,0,3,23
+2018-07-01,2018,3,Roscommon,Roscommon,21,11,5,37
+2018-07-01,2018,3,Sligo,Sligo,28,16,0,44
+2018-07-01,2018,3,South Dublin,Dublin,12,416,1,429
+2018-07-01,2018,3,Tipperary,Tipperary,34,6,0,40
+2018-07-01,2018,3,Waterford,Waterford,28,77,1,106
+2018-07-01,2018,3,Westmeath,Westmeath,31,0,0,31
+2018-07-01,2018,3,Wexford,Wexford,74,73,0,147
+2018-07-01,2018,3,Wicklow,Wicklow,32,93,0,125
+2018-10-01,2018,4,Carlow,Carlow,15,81,1,97
+2018-10-01,2018,4,Cavan,Cavan,31,16,0,47
+2018-10-01,2018,4,Clare,Clare,45,11,0,56
+2018-10-01,2018,4,Cork City,Cork,19,145,33,197
+2018-10-01,2018,4,Cork County,Cork,154,152,2,308
+2018-10-01,2018,4,Donegal,Donegal,82,39,10,131
+2018-10-01,2018,4,Dublin City,Dublin,16,264,354,634
+2018-10-01,2018,4,Dún Laoghaire-Rathdown,Dublin,14,182,160,356
+2018-10-01,2018,4,Fingal,Dublin,34,458,18,510
+2018-10-01,2018,4,Galway City,Galway,3,33,1,37
+2018-10-01,2018,4,Galway County,Galway,117,46,4,167
+2018-10-01,2018,4,Kerry,Kerry,41,50,7,98
+2018-10-01,2018,4,Kildare,Kildare,49,331,1,381
+2018-10-01,2018,4,Kilkenny,Kilkenny,56,16,13,85
+2018-10-01,2018,4,Laois,Laois,36,13,3,52
+2018-10-01,2018,4,Leitrim,Leitrim,6,8,1,15
+2018-10-01,2018,4,Limerick,Limerick,41,88,3,132
+2018-10-01,2018,4,Longford,Longford,17,7,1,25
+2018-10-01,2018,4,Louth,Louth,46,124,14,184
+2018-10-01,2018,4,Mayo,Mayo,71,23,0,94
+2018-10-01,2018,4,Meath,Meath,78,398,4,480
+2018-10-01,2018,4,Monaghan,Monaghan,31,1,0,32
+2018-10-01,2018,4,Offaly,Offaly,21,7,8,36
+2018-10-01,2018,4,Roscommon,Roscommon,28,19,0,47
+2018-10-01,2018,4,Sligo,Sligo,33,12,10,55
+2018-10-01,2018,4,South Dublin,Dublin,19,488,6,513
+2018-10-01,2018,4,Tipperary,Tipperary,64,5,1,70
+2018-10-01,2018,4,Waterford,Waterford,34,99,29,162
+2018-10-01,2018,4,Westmeath,Westmeath,37,33,6,76
+2018-10-01,2018,4,Wexford,Wexford,59,64,0,123
+2018-10-01,2018,4,Wicklow,Wicklow,39,149,14,202
+2019-01-01,2019,1,Carlow,Carlow,13,28,0,41
+2019-01-01,2019,1,Cavan,Cavan,22,5,4,31
+2019-01-01,2019,1,Clare,Clare,42,14,0,56
+2019-01-01,2019,1,Cork City,Cork,9,120,21,150
+2019-01-01,2019,1,Cork County,Cork,123,140,12,275
+2019-01-01,2019,1,Donegal,Donegal,68,11,7,86
+2019-01-01,2019,1,Dublin City,Dublin,19,213,286,518
+2019-01-01,2019,1,Dún Laoghaire-Rathdown,Dublin,12,108,79,199
+2019-01-01,2019,1,Fingal,Dublin,20,279,54,353
+2019-01-01,2019,1,Galway City,Galway,4,18,8,30
+2019-01-01,2019,1,Galway County,Galway,98,43,3,144
+2019-01-01,2019,1,Kerry,Kerry,48,28,4,80
+2019-01-01,2019,1,Kildare,Kildare,43,349,3,395
+2019-01-01,2019,1,Kilkenny,Kilkenny,41,13,0,54
+2019-01-01,2019,1,Laois,Laois,24,9,0,33
+2019-01-01,2019,1,Leitrim,Leitrim,4,1,6,11
+2019-01-01,2019,1,Limerick,Limerick,30,54,3,87
+2019-01-01,2019,1,Longford,Longford,12,27,0,39
+2019-01-01,2019,1,Louth,Louth,27,127,17,171
+2019-01-01,2019,1,Mayo,Mayo,51,44,1,96
+2019-01-01,2019,1,Meath,Meath,61,226,7,294
+2019-01-01,2019,1,Monaghan,Monaghan,31,31,0,62
+2019-01-01,2019,1,Offaly,Offaly,26,4,10,40
+2019-01-01,2019,1,Roscommon,Roscommon,35,4,0,39
+2019-01-01,2019,1,Sligo,Sligo,10,1,0,11
+2019-01-01,2019,1,South Dublin,Dublin,15,333,35,383
+2019-01-01,2019,1,Tipperary,Tipperary,51,17,4,72
+2019-01-01,2019,1,Waterford,Waterford,29,46,1,76
+2019-01-01,2019,1,Westmeath,Westmeath,30,19,3,52
+2019-01-01,2019,1,Wexford,Wexford,64,71,0,135
+2019-01-01,2019,1,Wicklow,Wicklow,28,180,0,208
+2019-04-01,2019,2,Carlow,Carlow,17,19,5,41
+2019-04-01,2019,2,Cavan,Cavan,24,5,3,32
+2019-04-01,2019,2,Clare,Clare,66,50,4,120
+2019-04-01,2019,2,Cork City,Cork,15,123,15,153
+2019-04-01,2019,2,Cork County,Cork,169,198,12,379
+2019-04-01,2019,2,Donegal,Donegal,76,18,16,110
+2019-04-01,2019,2,Dublin City,Dublin,19,150,234,403
+2019-04-01,2019,2,Dún Laoghaire-Rathdown,Dublin,13,60,124,197
+2019-04-01,2019,2,Fingal,Dublin,30,386,81,497
+2019-04-01,2019,2,Galway City,Galway,5,33,3,41
+2019-04-01,2019,2,Galway County,Galway,104,75,18,197
+2019-04-01,2019,2,Kerry,Kerry,65,35,2,102
+2019-04-01,2019,2,Kildare,Kildare,51,339,4,394
+2019-04-01,2019,2,Kilkenny,Kilkenny,34,14,0,48
+2019-04-01,2019,2,Laois,Laois,36,11,1,48
+2019-04-01,2019,2,Leitrim,Leitrim,11,0,0,11
+2019-04-01,2019,2,Limerick,Limerick,44,112,7,163
+2019-04-01,2019,2,Longford,Longford,9,6,0,15
+2019-04-01,2019,2,Louth,Louth,29,97,9,135
+2019-04-01,2019,2,Mayo,Mayo,55,24,2,81
+2019-04-01,2019,2,Meath,Meath,63,400,5,468
+2019-04-01,2019,2,Monaghan,Monaghan,39,13,5,57
+2019-04-01,2019,2,Offaly,Offaly,28,9,0,37
+2019-04-01,2019,2,Roscommon,Roscommon,26,4,4,34
+2019-04-01,2019,2,Sligo,Sligo,26,7,6,39
+2019-04-01,2019,2,South Dublin,Dublin,16,301,41,358
+2019-04-01,2019,2,Tipperary,Tipperary,58,19,2,79
+2019-04-01,2019,2,Waterford,Waterford,35,46,3,84
+2019-04-01,2019,2,Westmeath,Westmeath,40,17,2,59
+2019-04-01,2019,2,Wexford,Wexford,75,82,17,174
+2019-04-01,2019,2,Wicklow,Wicklow,42,177,14,233
+2019-07-01,2019,3,Carlow,Carlow,12,27,0,39
+2019-07-01,2019,3,Cavan,Cavan,34,4,0,38
+2019-07-01,2019,3,Clare,Clare,55,35,12,102
+2019-07-01,2019,3,Cork City,Cork,23,115,5,143
+2019-07-01,2019,3,Cork County,Cork,120,153,12,285
+2019-07-01,2019,3,Donegal,Donegal,80,14,39,133
+2019-07-01,2019,3,Dublin City,Dublin,18,86,266,370
+2019-07-01,2019,3,Dún Laoghaire-Rathdown,Dublin,20,99,369,488
+2019-07-01,2019,3,Fingal,Dublin,28,491,165,684
+2019-07-01,2019,3,Galway City,Galway,9,47,36,92
+2019-07-01,2019,3,Galway County,Galway,103,89,7,199
+2019-07-01,2019,3,Kerry,Kerry,71,44,0,115
+2019-07-01,2019,3,Kildare,Kildare,49,417,19,485
+2019-07-01,2019,3,Kilkenny,Kilkenny,37,56,0,93
+2019-07-01,2019,3,Laois,Laois,35,46,1,82
+2019-07-01,2019,3,Leitrim,Leitrim,9,0,1,10
+2019-07-01,2019,3,Limerick,Limerick,43,82,0,125
+2019-07-01,2019,3,Longford,Longford,15,11,2,28
+2019-07-01,2019,3,Louth,Louth,37,109,11,157
+2019-07-01,2019,3,Mayo,Mayo,69,23,1,93
+2019-07-01,2019,3,Meath,Meath,66,393,11,470
+2019-07-01,2019,3,Monaghan,Monaghan,31,61,6,98
+2019-07-01,2019,3,Offaly,Offaly,19,31,1,51
+2019-07-01,2019,3,Roscommon,Roscommon,28,3,2,33
+2019-07-01,2019,3,Sligo,Sligo,26,3,7,36
+2019-07-01,2019,3,South Dublin,Dublin,13,372,8,393
+2019-07-01,2019,3,Tipperary,Tipperary,49,8,25,82
+2019-07-01,2019,3,Waterford,Waterford,21,116,5,142
+2019-07-01,2019,3,Westmeath,Westmeath,40,15,6,61
+2019-07-01,2019,3,Wexford,Wexford,59,59,5,123
+2019-07-01,2019,3,Wicklow,Wicklow,32,302,17,351
+2019-10-01,2019,4,Carlow,Carlow,10,58,5,73
+2019-10-01,2019,4,Cavan,Cavan,29,7,0,36
+2019-10-01,2019,4,Clare,Clare,49,59,0,108
+2019-10-01,2019,4,Cork City,Cork,13,261,4,278
+2019-10-01,2019,4,Cork County,Cork,169,281,22,472
+2019-10-01,2019,4,Donegal,Donegal,86,15,0,101
+2019-10-01,2019,4,Dublin City,Dublin,23,65,400,488
+2019-10-01,2019,4,Dún Laoghaire-Rathdown,Dublin,13,82,159,254
+2019-10-01,2019,4,Fingal,Dublin,32,528,223,783
+2019-10-01,2019,4,Galway City,Galway,13,60,20,93
+2019-10-01,2019,4,Galway County,Galway,129,113,7,249
+2019-10-01,2019,4,Kerry,Kerry,50,85,11,146
+2019-10-01,2019,4,Kildare,Kildare,58,530,35,623
+2019-10-01,2019,4,Kilkenny,Kilkenny,42,18,34,94
+2019-10-01,2019,4,Laois,Laois,45,32,0,77
+2019-10-01,2019,4,Leitrim,Leitrim,6,0,1,7
+2019-10-01,2019,4,Limerick,Limerick,46,128,3,177
+2019-10-01,2019,4,Longford,Longford,11,38,1,50
+2019-10-01,2019,4,Louth,Louth,33,118,52,203
+2019-10-01,2019,4,Mayo,Mayo,82,83,2,167
+2019-10-01,2019,4,Meath,Meath,84,299,21,404
+2019-10-01,2019,4,Monaghan,Monaghan,39,24,0,63
+2019-10-01,2019,4,Offaly,Offaly,37,62,0,99
+2019-10-01,2019,4,Roscommon,Roscommon,35,9,3,47
+2019-10-01,2019,4,Sligo,Sligo,20,1,6,27
+2019-10-01,2019,4,South Dublin,Dublin,16,489,18,523
+2019-10-01,2019,4,Tipperary,Tipperary,45,29,2,76
+2019-10-01,2019,4,Waterford,Waterford,36,86,17,139
+2019-10-01,2019,4,Westmeath,Westmeath,33,37,0,70
+2019-10-01,2019,4,Wexford,Wexford,75,64,14,153
+2019-10-01,2019,4,Wicklow,Wicklow,50,160,112,322
+2020-01-01,2020,1,Carlow,Carlow,16,9,0,25
+2020-01-01,2020,1,Cavan,Cavan,30,6,1,37
+2020-01-01,2020,1,Clare,Clare,45,26,5,76
+2020-01-01,2020,1,Cork City,Cork,16,209,20,245
+2020-01-01,2020,1,Cork County,Cork,143,200,11,354
+2020-01-01,2020,1,Donegal,Donegal,67,49,4,120
+2020-01-01,2020,1,Dublin City,Dublin,21,41,593,655
+2020-01-01,2020,1,Dún Laoghaire-Rathdown,Dublin,12,113,124,249
+2020-01-01,2020,1,Fingal,Dublin,27,308,78,413
+2020-01-01,2020,1,Galway City,Galway,3,49,5,57
+2020-01-01,2020,1,Galway County,Galway,83,105,4,192
+2020-01-01,2020,1,Kerry,Kerry,55,29,1,85
+2020-01-01,2020,1,Kildare,Kildare,28,300,0,328
+2020-01-01,2020,1,Kilkenny,Kilkenny,32,59,21,112
+2020-01-01,2020,1,Laois,Laois,21,35,9,65
+2020-01-01,2020,1,Leitrim,Leitrim,5,0,0,5
+2020-01-01,2020,1,Limerick,Limerick,44,71,12,127
+2020-01-01,2020,1,Longford,Longford,8,8,3,19
+2020-01-01,2020,1,Louth,Louth,27,87,1,115
+2020-01-01,2020,1,Mayo,Mayo,59,57,4,120
+2020-01-01,2020,1,Meath,Meath,63,300,18,381
+2020-01-01,2020,1,Monaghan,Monaghan,27,9,8,44
+2020-01-01,2020,1,Offaly,Offaly,23,22,0,45
+2020-01-01,2020,1,Roscommon,Roscommon,24,4,0,28
+2020-01-01,2020,1,Sligo,Sligo,32,26,16,74
+2020-01-01,2020,1,South Dublin,Dublin,7,296,12,315
+2020-01-01,2020,1,Tipperary,Tipperary,47,16,5,68
+2020-01-01,2020,1,Waterford,Waterford,29,101,0,130
+2020-01-01,2020,1,Westmeath,Westmeath,20,56,6,82
+2020-01-01,2020,1,Wexford,Wexford,64,63,13,140
+2020-01-01,2020,1,Wicklow,Wicklow,27,184,11,222
+2020-04-01,2020,2,Carlow,Carlow,12,34,0,46
+2020-04-01,2020,2,Cavan,Cavan,23,7,0,30
+2020-04-01,2020,2,Clare,Clare,53,13,4,70
+2020-04-01,2020,2,Cork City,Cork,9,94,37,140
+2020-04-01,2020,2,Cork County,Cork,95,88,9,192
+2020-04-01,2020,2,Donegal,Donegal,51,31,16,98
+2020-04-01,2020,2,Dublin City,Dublin,10,33,209,252
+2020-04-01,2020,2,Dún Laoghaire-Rathdown,Dublin,5,59,38,102
+2020-04-01,2020,2,Fingal,Dublin,9,204,95,308
+2020-04-01,2020,2,Galway City,Galway,1,30,0,31
+2020-04-01,2020,2,Galway County,Galway,89,32,1,122
+2020-04-01,2020,2,Kerry,Kerry,36,16,3,55
+2020-04-01,2020,2,Kildare,Kildare,31,248,0,279
+2020-04-01,2020,2,Kilkenny,Kilkenny,29,38,0,67
+2020-04-01,2020,2,Laois,Laois,24,37,1,62
+2020-04-01,2020,2,Leitrim,Leitrim,5,0,0,5
+2020-04-01,2020,2,Limerick,Limerick,29,33,2,64
+2020-04-01,2020,2,Longford,Longford,15,1,1,17
+2020-04-01,2020,2,Louth,Louth,20,156,14,190
+2020-04-01,2020,2,Mayo,Mayo,30,19,4,53
+2020-04-01,2020,2,Meath,Meath,56,241,5,302
+2020-04-01,2020,2,Monaghan,Monaghan,32,1,0,33
+2020-04-01,2020,2,Offaly,Offaly,18,6,1,25
+2020-04-01,2020,2,Roscommon,Roscommon,24,1,0,25
+2020-04-01,2020,2,Sligo,Sligo,11,0,0,11
+2020-04-01,2020,2,South Dublin,Dublin,7,121,38,166
+2020-04-01,2020,2,Tipperary,Tipperary,34,25,1,60
+2020-04-01,2020,2,Waterford,Waterford,17,43,23,83
+2020-04-01,2020,2,Westmeath,Westmeath,25,22,8,55
+2020-04-01,2020,2,Wexford,Wexford,59,45,6,110
+2020-04-01,2020,2,Wicklow,Wicklow,12,157,0,169
+2020-07-01,2020,3,Carlow,Carlow,26,40,0,66
+2020-07-01,2020,3,Cavan,Cavan,41,18,4,63
+2020-07-01,2020,3,Clare,Clare,63,47,2,112
+2020-07-01,2020,3,Cork City,Cork,10,259,54,323
+2020-07-01,2020,3,Cork County,Cork,167,223,14,404
+2020-07-01,2020,3,Donegal,Donegal,78,48,5,131
+2020-07-01,2020,3,Dublin City,Dublin,27,69,289,385
+2020-07-01,2020,3,Dún Laoghaire-Rathdown,Dublin,16,101,81,198
+2020-07-01,2020,3,Fingal,Dublin,20,229,44,293
+2020-07-01,2020,3,Galway City,Galway,5,42,0,47
+2020-07-01,2020,3,Galway County,Galway,124,64,8,196
+2020-07-01,2020,3,Kerry,Kerry,61,101,19,181
+2020-07-01,2020,3,Kildare,Kildare,49,444,0,493
+2020-07-01,2020,3,Kilkenny,Kilkenny,44,41,2,87
+2020-07-01,2020,3,Laois,Laois,33,44,3,80
+2020-07-01,2020,3,Leitrim,Leitrim,12,0,0,12
+2020-07-01,2020,3,Limerick,Limerick,63,68,6,137
+2020-07-01,2020,3,Longford,Longford,19,10,2,31
+2020-07-01,2020,3,Louth,Louth,36,104,7,147
+2020-07-01,2020,3,Mayo,Mayo,79,48,3,130
+2020-07-01,2020,3,Meath,Meath,105,272,10,387
+2020-07-01,2020,3,Monaghan,Monaghan,35,22,2,59
+2020-07-01,2020,3,Offaly,Offaly,39,4,0,43
+2020-07-01,2020,3,Roscommon,Roscommon,31,11,3,45
+2020-07-01,2020,3,Sligo,Sligo,21,3,27,51
+2020-07-01,2020,3,South Dublin,Dublin,12,173,33,218
+2020-07-01,2020,3,Tipperary,Tipperary,49,35,3,87
+2020-07-01,2020,3,Waterford,Waterford,37,76,11,124
+2020-07-01,2020,3,Westmeath,Westmeath,34,25,0,59
+2020-07-01,2020,3,Wexford,Wexford,73,87,0,160
+2020-07-01,2020,3,Wicklow,Wicklow,45,161,71,277
+2020-10-01,2020,4,Carlow,Carlow,22,36,5,63
+2020-10-01,2020,4,Cavan,Cavan,26,37,3,66
+2020-10-01,2020,4,Clare,Clare,54,70,8,132
+2020-10-01,2020,4,Cork City,Cork,23,258,35,316
+2020-10-01,2020,4,Cork County,Cork,159,293,23,475
+2020-10-01,2020,4,Donegal,Donegal,97,85,43,225
+2020-10-01,2020,4,Dublin City,Dublin,24,135,749,908
+2020-10-01,2020,4,Dún Laoghaire-Rathdown,Dublin,17,102,154,273
+2020-10-01,2020,4,Fingal,Dublin,27,341,4,372
+2020-10-01,2020,4,Galway City,Galway,5,35,24,64
+2020-10-01,2020,4,Galway County,Galway,134,181,21,336
+2020-10-01,2020,4,Kerry,Kerry,73,142,32,247
+2020-10-01,2020,4,Kildare,Kildare,63,484,14,561
+2020-10-01,2020,4,Kilkenny,Kilkenny,43,59,15,117
+2020-10-01,2020,4,Laois,Laois,41,74,17,132
+2020-10-01,2020,4,Leitrim,Leitrim,14,3,0,17
+2020-10-01,2020,4,Limerick,Limerick,62,108,10,180
+2020-10-01,2020,4,Longford,Longford,17,14,3,34
+2020-10-01,2020,4,Louth,Louth,32,136,4,172
+2020-10-01,2020,4,Mayo,Mayo,73,34,2,109
+2020-10-01,2020,4,Meath,Meath,103,323,18,444
+2020-10-01,2020,4,Monaghan,Monaghan,34,37,6,77
+2020-10-01,2020,4,Offaly,Offaly,44,40,1,85
+2020-10-01,2020,4,Roscommon,Roscommon,39,17,5,61
+2020-10-01,2020,4,Sligo,Sligo,15,9,13,37
+2020-10-01,2020,4,South Dublin,Dublin,13,528,382,923
+2020-10-01,2020,4,Tipperary,Tipperary,58,17,9,84
+2020-10-01,2020,4,Waterford,Waterford,42,78,6,126
+2020-10-01,2020,4,Westmeath,Westmeath,45,46,0,91
+2020-10-01,2020,4,Wexford,Wexford,79,121,10,210
+2020-10-01,2020,4,Wicklow,Wicklow,40,284,46,370
+2021-01-01,2021,1,Carlow,Carlow,12,23,0,35
+2021-01-01,2021,1,Cavan,Cavan,28,16,9,53
+2021-01-01,2021,1,Clare,Clare,32,28,0,60
+2021-01-01,2021,1,Cork City,Cork,7,147,40,194
+2021-01-01,2021,1,Cork County,Cork,98,161,6,265
+2021-01-01,2021,1,Donegal,Donegal,55,20,8,83
+2021-01-01,2021,1,Dublin City,Dublin,15,40,310,365
+2021-01-01,2021,1,Dún Laoghaire-Rathdown,Dublin,11,79,26,116
+2021-01-01,2021,1,Fingal,Dublin,14,173,125,312
+2021-01-01,2021,1,Galway City,Galway,6,98,30,134
+2021-01-01,2021,1,Galway County,Galway,98,85,15,198
+2021-01-01,2021,1,Kerry,Kerry,50,74,6,130
+2021-01-01,2021,1,Kildare,Kildare,37,269,13,319
+2021-01-01,2021,1,Kilkenny,Kilkenny,34,24,1,59
+2021-01-01,2021,1,Laois,Laois,23,102,7,132
+2021-01-01,2021,1,Leitrim,Leitrim,4,5,3,12
+2021-01-01,2021,1,Limerick,Limerick,37,77,11,125
+2021-01-01,2021,1,Longford,Longford,12,8,3,23
+2021-01-01,2021,1,Louth,Louth,30,144,0,174
+2021-01-01,2021,1,Mayo,Mayo,51,11,3,65
+2021-01-01,2021,1,Meath,Meath,55,169,11,235
+2021-01-01,2021,1,Monaghan,Monaghan,33,14,0,47
+2021-01-01,2021,1,Offaly,Offaly,27,23,0,50
+2021-01-01,2021,1,Roscommon,Roscommon,17,37,1,55
+2021-01-01,2021,1,Sligo,Sligo,10,14,0,24
+2021-01-01,2021,1,South Dublin,Dublin,9,126,77,212
+2021-01-01,2021,1,Tipperary,Tipperary,36,21,1,58
+2021-01-01,2021,1,Waterford,Waterford,27,48,0,75
+2021-01-01,2021,1,Westmeath,Westmeath,34,59,2,95
+2021-01-01,2021,1,Wexford,Wexford,54,53,10,117
+2021-01-01,2021,1,Wicklow,Wicklow,21,111,2,134
+2021-04-01,2021,2,Carlow,Carlow,21,58,0,79
+2021-04-01,2021,2,Cavan,Cavan,41,18,0,59
+2021-04-01,2021,2,Clare,Clare,53,66,0,119
+2021-04-01,2021,2,Cork City,Cork,13,138,3,154
+2021-04-01,2021,2,Cork County,Cork,118,278,11,407
+2021-04-01,2021,2,Donegal,Donegal,81,30,12,123
+2021-04-01,2021,2,Dublin City,Dublin,13,61,318,392
+2021-04-01,2021,2,Dún Laoghaire-Rathdown,Dublin,6,52,263,321
+2021-04-01,2021,2,Fingal,Dublin,25,281,213,519
+2021-04-01,2021,2,Galway City,Galway,6,72,10,88
+2021-04-01,2021,2,Galway County,Galway,110,37,6,153
+2021-04-01,2021,2,Kerry,Kerry,70,23,6,99
+2021-04-01,2021,2,Kildare,Kildare,38,331,115,484
+2021-04-01,2021,2,Kilkenny,Kilkenny,42,30,35,107
+2021-04-01,2021,2,Laois,Laois,29,52,2,83
+2021-04-01,2021,2,Leitrim,Leitrim,4,20,2,26
+2021-04-01,2021,2,Limerick,Limerick,35,96,6,137
+2021-04-01,2021,2,Longford,Longford,19,4,1,24
+2021-04-01,2021,2,Louth,Louth,17,119,29,165
+2021-04-01,2021,2,Mayo,Mayo,55,28,15,98
+2021-04-01,2021,2,Meath,Meath,50,175,19,244
+2021-04-01,2021,2,Monaghan,Monaghan,32,21,1,54
+2021-04-01,2021,2,Offaly,Offaly,25,21,3,49
+2021-04-01,2021,2,Roscommon,Roscommon,24,33,4,61
+2021-04-01,2021,2,Sligo,Sligo,16,14,0,30
+2021-04-01,2021,2,South Dublin,Dublin,8,175,105,288
+2021-04-01,2021,2,Tipperary,Tipperary,37,24,8,69
+2021-04-01,2021,2,Waterford,Waterford,34,91,3,128
+2021-04-01,2021,2,Westmeath,Westmeath,27,31,8,66
+2021-04-01,2021,2,Wexford,Wexford,68,88,27,183
+2021-04-01,2021,2,Wicklow,Wicklow,38,63,47,148
+2021-07-01,2021,3,Carlow,Carlow,9,33,2,44
+2021-07-01,2021,3,Cavan,Cavan,26,15,1,42
+2021-07-01,2021,3,Clare,Clare,67,20,0,87
+2021-07-01,2021,3,Cork City,Cork,10,126,14,150
+2021-07-01,2021,3,Cork County,Cork,146,249,1,396
+2021-07-01,2021,3,Donegal,Donegal,91,9,9,109
+2021-07-01,2021,3,Dublin City,Dublin,13,83,275,371
+2021-07-01,2021,3,Dún Laoghaire-Rathdown,Dublin,21,46,256,323
+2021-07-01,2021,3,Fingal,Dublin,16,269,109,394
+2021-07-01,2021,3,Galway City,Galway,8,20,20,48
+2021-07-01,2021,3,Galway County,Galway,106,78,10,194
+2021-07-01,2021,3,Kerry,Kerry,52,49,8,109
+2021-07-01,2021,3,Kildare,Kildare,48,409,86,543
+2021-07-01,2021,3,Kilkenny,Kilkenny,39,34,2,75
+2021-07-01,2021,3,Laois,Laois,27,79,4,110
+2021-07-01,2021,3,Leitrim,Leitrim,11,14,0,25
+2021-07-01,2021,3,Limerick,Limerick,46,89,10,145
+2021-07-01,2021,3,Longford,Longford,15,0,2,17
+2021-07-01,2021,3,Louth,Louth,42,107,9,158
+2021-07-01,2021,3,Mayo,Mayo,59,25,2,86
+2021-07-01,2021,3,Meath,Meath,59,198,3,260
+2021-07-01,2021,3,Monaghan,Monaghan,34,0,0,34
+2021-07-01,2021,3,Offaly,Offaly,21,39,0,60
+2021-07-01,2021,3,Roscommon,Roscommon,27,27,2,56
+2021-07-01,2021,3,Sligo,Sligo,21,18,3,42
+2021-07-01,2021,3,South Dublin,Dublin,10,108,22,140
+2021-07-01,2021,3,Tipperary,Tipperary,38,13,9,60
+2021-07-01,2021,3,Waterford,Waterford,26,101,11,138
+2021-07-01,2021,3,Westmeath,Westmeath,28,12,0,40
+2021-07-01,2021,3,Wexford,Wexford,51,77,10,138
+2021-07-01,2021,3,Wicklow,Wicklow,26,129,73,228
+2021-10-01,2021,4,Carlow,Carlow,22,72,0,94
+2021-10-01,2021,4,Cavan,Cavan,32,8,1,41
+2021-10-01,2021,4,Clare,Clare,44,95,4,143
+2021-10-01,2021,4,Cork City,Cork,7,207,27,241
+2021-10-01,2021,4,Cork County,Cork,151,250,9,410
+2021-10-01,2021,4,Donegal,Donegal,100,57,5,162
+2021-10-01,2021,4,Dublin City,Dublin,16,42,890,948
+2021-10-01,2021,4,Dún Laoghaire-Rathdown,Dublin,19,66,520,605
+2021-10-01,2021,4,Fingal,Dublin,28,270,337,635
+2021-10-01,2021,4,Galway City,Galway,6,21,5,32
+2021-10-01,2021,4,Galway County,Galway,105,80,15,200
+2021-10-01,2021,4,Kerry,Kerry,48,51,4,103
+2021-10-01,2021,4,Kildare,Kildare,47,601,39,687
+2021-10-01,2021,4,Kilkenny,Kilkenny,42,41,1,84
+2021-10-01,2021,4,Laois,Laois,32,29,5,66
+2021-10-01,2021,4,Leitrim,Leitrim,15,5,1,21
+2021-10-01,2021,4,Limerick,Limerick,50,113,27,190
+2021-10-01,2021,4,Longford,Longford,13,47,0,60
+2021-10-01,2021,4,Louth,Louth,35,113,19,167
+2021-10-01,2021,4,Mayo,Mayo,68,41,12,121
+2021-10-01,2021,4,Meath,Meath,111,397,21,529
+2021-10-01,2021,4,Monaghan,Monaghan,41,12,13,66
+2021-10-01,2021,4,Offaly,Offaly,33,53,1,87
+2021-10-01,2021,4,Roscommon,Roscommon,27,10,0,37
+2021-10-01,2021,4,Sligo,Sligo,20,28,0,48
+2021-10-01,2021,4,South Dublin,Dublin,7,148,147,302
+2021-10-01,2021,4,Tipperary,Tipperary,54,57,7,118
+2021-10-01,2021,4,Waterford,Waterford,49,130,0,179
+2021-10-01,2021,4,Westmeath,Westmeath,32,9,0,41
+2021-10-01,2021,4,Wexford,Wexford,84,158,12,254
+2021-10-01,2021,4,Wicklow,Wicklow,39,195,3,237
+2022-01-01,2022,1,Carlow,Carlow,18,42,0,60
+2022-01-01,2022,1,Cavan,Cavan,26,17,0,43
+2022-01-01,2022,1,Clare,Clare,48,86,9,143
+2022-01-01,2022,1,Cork City,Cork,12,134,3,149
+2022-01-01,2022,1,Cork County,Cork,132,195,18,345
+2022-01-01,2022,1,Donegal,Donegal,68,57,2,127
+2022-01-01,2022,1,Dublin City,Dublin,13,54,906,973
+2022-01-01,2022,1,Dún Laoghaire-Rathdown,Dublin,11,108,462,581
+2022-01-01,2022,1,Fingal,Dublin,21,242,84,347
+2022-01-01,2022,1,Galway City,Galway,4,13,1,18
+2022-01-01,2022,1,Galway County,Galway,109,49,14,172
+2022-01-01,2022,1,Kerry,Kerry,41,78,14,133
+2022-01-01,2022,1,Kildare,Kildare,37,255,16,308
+2022-01-01,2022,1,Kilkenny,Kilkenny,39,18,1,58
+2022-01-01,2022,1,Laois,Laois,36,40,0,76
+2022-01-01,2022,1,Leitrim,Leitrim,9,0,0,9
+2022-01-01,2022,1,Limerick,Limerick,47,95,8,150
+2022-01-01,2022,1,Longford,Longford,20,5,1,26
+2022-01-01,2022,1,Louth,Louth,28,153,18,199
+2022-01-01,2022,1,Mayo,Mayo,38,48,12,98
+2022-01-01,2022,1,Meath,Meath,69,203,4,276
+2022-01-01,2022,1,Monaghan,Monaghan,16,39,1,56
+2022-01-01,2022,1,Offaly,Offaly,23,102,13,138
+2022-01-01,2022,1,Roscommon,Roscommon,24,15,2,41
+2022-01-01,2022,1,Sligo,Sligo,17,18,1,36
+2022-01-01,2022,1,South Dublin,Dublin,10,195,38,243
+2022-01-01,2022,1,Tipperary,Tipperary,44,24,11,79
+2022-01-01,2022,1,Waterford,Waterford,31,99,25,155
+2022-01-01,2022,1,Westmeath,Westmeath,28,23,18,69
+2022-01-01,2022,1,Wexford,Wexford,63,152,2,217
+2022-01-01,2022,1,Wicklow,Wicklow,23,240,5,268
+2022-04-01,2022,2,Carlow,Carlow,20,31,0,51
+2022-04-01,2022,2,Cavan,Cavan,29,47,4,80
+2022-04-01,2022,2,Clare,Clare,54,91,20,165
+2022-04-01,2022,2,Cork City,Cork,19,237,107,363
+2022-04-01,2022,2,Cork County,Cork,170,273,42,485
+2022-04-01,2022,2,Donegal,Donegal,92,59,4,155
+2022-04-01,2022,2,Dublin City,Dublin,16,38,967,1021
+2022-04-01,2022,2,Dún Laoghaire-Rathdown,Dublin,8,125,535,668
+2022-04-01,2022,2,Fingal,Dublin,22,347,223,592
+2022-04-01,2022,2,Galway City,Galway,5,77,58,140
+2022-04-01,2022,2,Galway County,Galway,130,98,3,231
+2022-04-01,2022,2,Kerry,Kerry,63,148,2,213
+2022-04-01,2022,2,Kildare,Kildare,38,454,74,566
+2022-04-01,2022,2,Kilkenny,Kilkenny,39,95,12,146
+2022-04-01,2022,2,Laois,Laois,40,99,13,152
+2022-04-01,2022,2,Leitrim,Leitrim,10,1,2,13
+2022-04-01,2022,2,Limerick,Limerick,53,121,37,211
+2022-04-01,2022,2,Longford,Longford,14,1,5,20
+2022-04-01,2022,2,Louth,Louth,29,154,17,200
+2022-04-01,2022,2,Mayo,Mayo,70,42,2,114
+2022-04-01,2022,2,Meath,Meath,67,462,8,537
+2022-04-01,2022,2,Monaghan,Monaghan,40,43,15,98
+2022-04-01,2022,2,Offaly,Offaly,32,46,9,87
+2022-04-01,2022,2,Roscommon,Roscommon,26,0,1,27
+2022-04-01,2022,2,Sligo,Sligo,23,20,4,47
+2022-04-01,2022,2,South Dublin,Dublin,9,321,95,425
+2022-04-01,2022,2,Tipperary,Tipperary,51,37,18,106
+2022-04-01,2022,2,Waterford,Waterford,26,65,2,93
+2022-04-01,2022,2,Westmeath,Westmeath,37,28,26,91
+2022-04-01,2022,2,Wexford,Wexford,58,100,10,168
+2022-04-01,2022,2,Wicklow,Wicklow,37,274,2,313
+2022-07-01,2022,3,Carlow,Carlow,22,29,3,54
+2022-07-01,2022,3,Cavan,Cavan,38,15,4,57
+2022-07-01,2022,3,Clare,Clare,58,66,1,125
+2022-07-01,2022,3,Cork City,Cork,16,226,88,330
+2022-07-01,2022,3,Cork County,Cork,183,274,24,481
+2022-07-01,2022,3,Donegal,Donegal,112,43,12,167
+2022-07-01,2022,3,Dublin City,Dublin,14,66,1135,1215
+2022-07-01,2022,3,Dún Laoghaire-Rathdown,Dublin,8,118,251,377
+2022-07-01,2022,3,Fingal,Dublin,23,391,146,560
+2022-07-01,2022,3,Galway City,Galway,12,68,79,159
+2022-07-01,2022,3,Galway County,Galway,114,100,10,224
+2022-07-01,2022,3,Kerry,Kerry,72,58,8,138
+2022-07-01,2022,3,Kildare,Kildare,44,539,165,748
+2022-07-01,2022,3,Kilkenny,Kilkenny,43,17,15,75
+2022-07-01,2022,3,Laois,Laois,38,36,5,79
+2022-07-01,2022,3,Leitrim,Leitrim,17,4,2,23
+2022-07-01,2022,3,Limerick,Limerick,57,128,5,190
+2022-07-01,2022,3,Longford,Longford,20,14,16,50
+2022-07-01,2022,3,Louth,Louth,38,144,9,191
+2022-07-01,2022,3,Mayo,Mayo,80,34,4,118
+2022-07-01,2022,3,Meath,Meath,85,302,3,390
+2022-07-01,2022,3,Monaghan,Monaghan,37,26,0,63
+2022-07-01,2022,3,Offaly,Offaly,40,18,4,62
+2022-07-01,2022,3,Roscommon,Roscommon,27,12,3,42
+2022-07-01,2022,3,Sligo,Sligo,36,22,2,60
+2022-07-01,2022,3,South Dublin,Dublin,11,341,105,457
+2022-07-01,2022,3,Tipperary,Tipperary,59,2,5,66
+2022-07-01,2022,3,Waterford,Waterford,32,65,10,107
+2022-07-01,2022,3,Westmeath,Westmeath,49,92,6,147
+2022-07-01,2022,3,Wexford,Wexford,85,142,54,281
+2022-07-01,2022,3,Wicklow,Wicklow,41,183,102,326
+2022-10-01,2022,4,Carlow,Carlow,18,41,7,66
+2022-10-01,2022,4,Cavan,Cavan,25,36,10,71
+2022-10-01,2022,4,Clare,Clare,69,54,0,123
+2022-10-01,2022,4,Cork City,Cork,18,244,90,352
+2022-10-01,2022,4,Cork County,Cork,196,347,12,555
+2022-10-01,2022,4,Donegal,Donegal,92,102,5,199
+2022-10-01,2022,4,Dublin City,Dublin,16,54,592,662
+2022-10-01,2022,4,Dún Laoghaire-Rathdown,Dublin,13,234,833,1080
+2022-10-01,2022,4,Fingal,Dublin,27,292,213,532
+2022-10-01,2022,4,Galway City,Galway,6,54,35,95
+2022-10-01,2022,4,Galway County,Galway,128,135,5,268
+2022-10-01,2022,4,Kerry,Kerry,61,61,5,127
+2022-10-01,2022,4,Kildare,Kildare,46,826,130,1002
+2022-10-01,2022,4,Kilkenny,Kilkenny,50,65,27,142
+2022-10-01,2022,4,Laois,Laois,34,128,43,205
+2022-10-01,2022,4,Leitrim,Leitrim,7,16,0,23
+2022-10-01,2022,4,Limerick,Limerick,59,148,3,210
+2022-10-01,2022,4,Longford,Longford,19,2,6,27
+2022-10-01,2022,4,Louth,Louth,47,140,12,199
+2022-10-01,2022,4,Mayo,Mayo,63,54,3,120
+2022-10-01,2022,4,Meath,Meath,89,481,78,648
+2022-10-01,2022,4,Monaghan,Monaghan,36,81,1,118
+2022-10-01,2022,4,Offaly,Offaly,48,65,9,122
+2022-10-01,2022,4,Roscommon,Roscommon,37,24,6,67
+2022-10-01,2022,4,Sligo,Sligo,20,48,0,68
+2022-10-01,2022,4,South Dublin,Dublin,11,296,315,622
+2022-10-01,2022,4,Tipperary,Tipperary,57,97,11,165
+2022-10-01,2022,4,Waterford,Waterford,51,134,13,198
+2022-10-01,2022,4,Westmeath,Westmeath,36,50,10,96
+2022-10-01,2022,4,Wexford,Wexford,92,186,5,283
+2022-10-01,2022,4,Wicklow,Wicklow,44,327,260,631
+2023-01-01,2023,1,Carlow,Carlow,13,28,0,41
+2023-01-01,2023,1,Cavan,Cavan,24,24,7,55
+2023-01-01,2023,1,Clare,Clare,62,39,1,102
+2023-01-01,2023,1,Cork City,Cork,10,188,62,260
+2023-01-01,2023,1,Cork County,Cork,130,313,30,473
+2023-01-01,2023,1,Donegal,Donegal,83,53,2,138
+2023-01-01,2023,1,Dublin City,Dublin,18,62,426,506
+2023-01-01,2023,1,Dún Laoghaire-Rathdown,Dublin,10,117,752,879
+2023-01-01,2023,1,Fingal,Dublin,16,292,99,407
+2023-01-01,2023,1,Galway City,Galway,13,33,47,93
+2023-01-01,2023,1,Galway County,Galway,102,67,15,184
+2023-01-01,2023,1,Kerry,Kerry,53,50,13,116
+2023-01-01,2023,1,Kildare,Kildare,40,512,47,599
+2023-01-01,2023,1,Kilkenny,Kilkenny,41,31,6,78
+2023-01-01,2023,1,Laois,Laois,26,76,7,109
+2023-01-01,2023,1,Leitrim,Leitrim,9,22,6,37
+2023-01-01,2023,1,Limerick,Limerick,36,109,60,205
+2023-01-01,2023,1,Longford,Longford,8,8,1,17
+2023-01-01,2023,1,Louth,Louth,39,60,70,169
+2023-01-01,2023,1,Mayo,Mayo,70,32,10,112
+2023-01-01,2023,1,Meath,Meath,63,203,14,280
+2023-01-01,2023,1,Monaghan,Monaghan,23,40,3,66
+2023-01-01,2023,1,Offaly,Offaly,30,72,1,103
+2023-01-01,2023,1,Roscommon,Roscommon,18,10,9,37
+2023-01-01,2023,1,Sligo,Sligo,19,19,5,43
+2023-01-01,2023,1,South Dublin,Dublin,12,163,541,716
+2023-01-01,2023,1,Tipperary,Tipperary,44,67,8,119
+2023-01-01,2023,1,Waterford,Waterford,28,86,18,132
+2023-01-01,2023,1,Westmeath,Westmeath,22,25,5,52
+2023-01-01,2023,1,Wexford,Wexford,79,136,13,228
+2023-01-01,2023,1,Wicklow,Wicklow,31,143,94,268
+2023-04-01,2023,2,Carlow,Carlow,24,29,1,54
+2023-04-01,2023,2,Cavan,Cavan,36,4,2,42
+2023-04-01,2023,2,Clare,Clare,47,34,2,83
+2023-04-01,2023,2,Cork City,Cork,16,281,6,303
+2023-04-01,2023,2,Cork County,Cork,170,321,34,525
+2023-04-01,2023,2,Donegal,Donegal,104,47,14,165
+2023-04-01,2023,2,Dublin City,Dublin,14,22,486,522
+2023-04-01,2023,2,Dún Laoghaire-Rathdown,Dublin,13,240,555,808
+2023-04-01,2023,2,Fingal,Dublin,23,524,3,550
+2023-04-01,2023,2,Galway City,Galway,11,26,37,74
+2023-04-01,2023,2,Galway County,Galway,132,109,28,269
+2023-04-01,2023,2,Kerry,Kerry,64,84,40,188
+2023-04-01,2023,2,Kildare,Kildare,45,497,215,757
+2023-04-01,2023,2,Kilkenny,Kilkenny,31,51,12,94
+2023-04-01,2023,2,Laois,Laois,29,166,31,226
+2023-04-01,2023,2,Leitrim,Leitrim,10,7,4,21
+2023-04-01,2023,2,Limerick,Limerick,55,90,2,147
+2023-04-01,2023,2,Longford,Longford,11,0,7,18
+2023-04-01,2023,2,Louth,Louth,33,134,28,195
+2023-04-01,2023,2,Mayo,Mayo,71,59,9,139
+2023-04-01,2023,2,Meath,Meath,67,312,25,404
+2023-04-01,2023,2,Monaghan,Monaghan,32,15,5,52
+2023-04-01,2023,2,Offaly,Offaly,30,65,0,95
+2023-04-01,2023,2,Roscommon,Roscommon,27,17,3,47
+2023-04-01,2023,2,Sligo,Sligo,19,56,4,79
+2023-04-01,2023,2,South Dublin,Dublin,3,244,220,467
+2023-04-01,2023,2,Tipperary,Tipperary,74,35,7,116
+2023-04-01,2023,2,Waterford,Waterford,35,111,21,167
+2023-04-01,2023,2,Westmeath,Westmeath,34,25,2,61
+2023-04-01,2023,2,Wexford,Wexford,89,130,18,237
+2023-04-01,2023,2,Wicklow,Wicklow,49,283,15,347
+2023-07-01,2023,3,Carlow,Carlow,25,30,0,55
+2023-07-01,2023,3,Cavan,Cavan,34,57,1,92
+2023-07-01,2023,3,Clare,Clare,66,27,2,95
+2023-07-01,2023,3,Cork City,Cork,16,117,23,156
+2023-07-01,2023,3,Cork County,Cork,167,368,3,538
+2023-07-01,2023,3,Donegal,Donegal,110,74,5,189
+2023-07-01,2023,3,Dublin City,Dublin,14,7,867,888
+2023-07-01,2023,3,Dún Laoghaire-Rathdown,Dublin,13,171,452,636
+2023-07-01,2023,3,Fingal,Dublin,22,339,412,773
+2023-07-01,2023,3,Galway City,Galway,5,27,78,110
+2023-07-01,2023,3,Galway County,Galway,142,117,24,283
+2023-07-01,2023,3,Kerry,Kerry,71,52,17,140
+2023-07-01,2023,3,Kildare,Kildare,48,392,136,576
+2023-07-01,2023,3,Kilkenny,Kilkenny,44,70,11,125
+2023-07-01,2023,3,Laois,Laois,28,114,25,167
+2023-07-01,2023,3,Leitrim,Leitrim,15,0,2,17
+2023-07-01,2023,3,Limerick,Limerick,41,107,46,194
+2023-07-01,2023,3,Longford,Longford,17,5,7,29
+2023-07-01,2023,3,Louth,Louth,22,144,105,271
+2023-07-01,2023,3,Mayo,Mayo,68,53,4,125
+2023-07-01,2023,3,Meath,Meath,88,266,48,402
+2023-07-01,2023,3,Monaghan,Monaghan,38,23,1,62
+2023-07-01,2023,3,Offaly,Offaly,40,65,15,120
+2023-07-01,2023,3,Roscommon,Roscommon,24,5,11,40
+2023-07-01,2023,3,Sligo,Sligo,27,36,1,64
+2023-07-01,2023,3,South Dublin,Dublin,10,260,993,1263
+2023-07-01,2023,3,Tipperary,Tipperary,51,84,4,139
+2023-07-01,2023,3,Waterford,Waterford,30,83,3,116
+2023-07-01,2023,3,Westmeath,Westmeath,32,64,13,109
+2023-07-01,2023,3,Wexford,Wexford,78,121,3,202
+2023-07-01,2023,3,Wicklow,Wicklow,30,364,17,411
+2023-10-01,2023,4,Carlow,Carlow,37,46,6,89
+2023-10-01,2023,4,Cavan,Cavan,35,30,5,70
+2023-10-01,2023,4,Clare,Clare,56,62,5,123
+2023-10-01,2023,4,Cork City,Cork,12,109,198,319
+2023-10-01,2023,4,Cork County,Cork,157,337,27,521
+2023-10-01,2023,4,Donegal,Donegal,103,38,1,142
+2023-10-01,2023,4,Dublin City,Dublin,20,47,1447,1514
+2023-10-01,2023,4,Dún Laoghaire-Rathdown,Dublin,12,223,1004,1239
+2023-10-01,2023,4,Fingal,Dublin,31,179,417,627
+2023-10-01,2023,4,Galway City,Galway,3,26,51,80
+2023-10-01,2023,4,Galway County,Galway,146,61,12,219
+2023-10-01,2023,4,Kerry,Kerry,67,62,38,167
+2023-10-01,2023,4,Kildare,Kildare,50,635,89,774
+2023-10-01,2023,4,Kilkenny,Kilkenny,41,208,6,255
+2023-10-01,2023,4,Laois,Laois,36,175,30,241
+2023-10-01,2023,4,Leitrim,Leitrim,16,4,5,25
+2023-10-01,2023,4,Limerick,Limerick,57,137,48,242
+2023-10-01,2023,4,Longford,Longford,20,30,5,55
+2023-10-01,2023,4,Louth,Louth,36,335,75,446
+2023-10-01,2023,4,Mayo,Mayo,86,54,3,143
+2023-10-01,2023,4,Meath,Meath,65,361,27,453
+2023-10-01,2023,4,Monaghan,Monaghan,35,16,3,54
+2023-10-01,2023,4,Offaly,Offaly,33,171,21,225
+2023-10-01,2023,4,Roscommon,Roscommon,27,41,2,70
+2023-10-01,2023,4,Sligo,Sligo,27,44,5,76
+2023-10-01,2023,4,South Dublin,Dublin,6,418,364,788
+2023-10-01,2023,4,Tipperary,Tipperary,56,77,0,133
+2023-10-01,2023,4,Waterford,Waterford,37,91,10,138
+2023-10-01,2023,4,Westmeath,Westmeath,38,222,15,275
+2023-10-01,2023,4,Wexford,Wexford,81,190,25,296
+2023-10-01,2023,4,Wicklow,Wicklow,39,321,41,401
+2024-01-01,2024,1,Carlow,Carlow,20,35,2,57
+2024-01-01,2024,1,Cavan,Cavan,33,17,0,50
+2024-01-01,2024,1,Clare,Clare,48,78,1,127
+2024-01-01,2024,1,Cork City,Cork,11,185,41,237
+2024-01-01,2024,1,Cork County,Cork,110,340,8,458
+2024-01-01,2024,1,Donegal,Donegal,80,42,3,125
+2024-01-01,2024,1,Dublin City,Dublin,16,15,459,490
+2024-01-01,2024,1,Dún Laoghaire-Rathdown,Dublin,14,187,179,380
+2024-01-01,2024,1,Fingal,Dublin,12,130,151,293
+2024-01-01,2024,1,Galway City,Galway,4,28,34,66
+2024-01-01,2024,1,Galway County,Galway,113,93,4,210
+2024-01-01,2024,1,Kerry,Kerry,56,9,7,72
+2024-01-01,2024,1,Kildare,Kildare,27,235,10,272
+2024-01-01,2024,1,Kilkenny,Kilkenny,36,82,1,119
+2024-01-01,2024,1,Laois,Laois,33,110,1,144
+2024-01-01,2024,1,Leitrim,Leitrim,12,6,0,18
+2024-01-01,2024,1,Limerick,Limerick,53,121,17,191
+2024-01-01,2024,1,Longford,Longford,18,8,6,32
+2024-01-01,2024,1,Louth,Louth,31,136,9,176
+2024-01-01,2024,1,Mayo,Mayo,49,27,6,82
+2024-01-01,2024,1,Meath,Meath,58,274,135,467
+2024-01-01,2024,1,Monaghan,Monaghan,30,35,0,65
+2024-01-01,2024,1,Offaly,Offaly,32,61,4,97
+2024-01-01,2024,1,Roscommon,Roscommon,24,28,4,56
+2024-01-01,2024,1,Sligo,Sligo,14,13,12,39
+2024-01-01,2024,1,South Dublin,Dublin,8,247,441,696
+2024-01-01,2024,1,Tipperary,Tipperary,53,37,5,95
+2024-01-01,2024,1,Waterford,Waterford,30,109,8,147
+2024-01-01,2024,1,Westmeath,Westmeath,23,65,0,88
+2024-01-01,2024,1,Wexford,Wexford,69,97,2,168
+2024-01-01,2024,1,Wicklow,Wicklow,44,221,9,274
+2024-04-01,2024,2,Carlow,Carlow,24,34,8,66
+2024-04-01,2024,2,Cavan,Cavan,36,33,0,69
+2024-04-01,2024,2,Clare,Clare,54,44,4,102
+2024-04-01,2024,2,Cork City,Cork,15,192,94,301
+2024-04-01,2024,2,Cork County,Cork,147,356,29,532
+2024-04-01,2024,2,Donegal,Donegal,95,37,6,138
+2024-04-01,2024,2,Dublin City,Dublin,11,12,555,578
+2024-04-01,2024,2,Dún Laoghaire-Rathdown,Dublin,13,229,197,439
+2024-04-01,2024,2,Fingal,Dublin,15,213,115,343
+2024-04-01,2024,2,Galway City,Galway,7,59,8,74
+2024-04-01,2024,2,Galway County,Galway,99,144,17,260
+2024-04-01,2024,2,Kerry,Kerry,64,7,31,102
+2024-04-01,2024,2,Kildare,Kildare,43,266,35,344
+2024-04-01,2024,2,Kilkenny,Kilkenny,30,73,6,109
+2024-04-01,2024,2,Laois,Laois,41,79,9,129
+2024-04-01,2024,2,Leitrim,Leitrim,19,8,4,31
+2024-04-01,2024,2,Limerick,Limerick,48,130,46,224
+2024-04-01,2024,2,Longford,Longford,18,15,8,41
+2024-04-01,2024,2,Louth,Louth,32,163,46,241
+2024-04-01,2024,2,Mayo,Mayo,96,51,13,160
+2024-04-01,2024,2,Meath,Meath,73,250,58,381
+2024-04-01,2024,2,Monaghan,Monaghan,34,25,5,64
+2024-04-01,2024,2,Offaly,Offaly,30,30,2,62
+2024-04-01,2024,2,Roscommon,Roscommon,16,15,2,33
+2024-04-01,2024,2,Sligo,Sligo,26,25,0,51
+2024-04-01,2024,2,South Dublin,Dublin,10,504,187,701
+2024-04-01,2024,2,Tipperary,Tipperary,68,92,8,168
+2024-04-01,2024,2,Waterford,Waterford,29,154,20,203
+2024-04-01,2024,2,Westmeath,Westmeath,26,154,4,184
+2024-04-01,2024,2,Wexford,Wexford,77,195,0,272
+2024-04-01,2024,2,Wicklow,Wicklow,37,365,4,406
+2024-07-01,2024,3,Carlow,Carlow,22,24,1,47
+2024-07-01,2024,3,Cavan,Cavan,34,20,6,60
+2024-07-01,2024,3,Clare,Clare,52,106,1,159
+2024-07-01,2024,3,Cork City,Cork,13,187,106,306
+2024-07-01,2024,3,Cork County,Cork,133,522,22,677
+2024-07-01,2024,3,Donegal,Donegal,102,66,10,178
+2024-07-01,2024,3,Dublin City,Dublin,18,40,1067,1125
+2024-07-01,2024,3,Dún Laoghaire-Rathdown,Dublin,20,283,301,604
+2024-07-01,2024,3,Fingal,Dublin,26,408,257,691
+2024-07-01,2024,3,Galway City,Galway,1,36,0,37
+2024-07-01,2024,3,Galway County,Galway,124,110,12,246
+2024-07-01,2024,3,Kerry,Kerry,62,38,30,130
+2024-07-01,2024,3,Kildare,Kildare,30,314,6,350
+2024-07-01,2024,3,Kilkenny,Kilkenny,47,59,10,116
+2024-07-01,2024,3,Laois,Laois,38,164,30,232
+2024-07-01,2024,3,Leitrim,Leitrim,13,5,1,19
+2024-07-01,2024,3,Limerick,Limerick,69,177,110,356
+2024-07-01,2024,3,Longford,Longford,12,21,1,34
+2024-07-01,2024,3,Louth,Louth,28,241,93,362
+2024-07-01,2024,3,Mayo,Mayo,68,63,12,143
+2024-07-01,2024,3,Meath,Meath,57,232,20,309
+2024-07-01,2024,3,Monaghan,Monaghan,34,44,8,86
+2024-07-01,2024,3,Offaly,Offaly,32,87,4,123
+2024-07-01,2024,3,Roscommon,Roscommon,19,11,20,50
+2024-07-01,2024,3,Sligo,Sligo,19,18,2,39
+2024-07-01,2024,3,South Dublin,Dublin,5,502,802,1309
+2024-07-01,2024,3,Tipperary,Tipperary,44,42,14,100
+2024-07-01,2024,3,Waterford,Waterford,34,161,29,224
+2024-07-01,2024,3,Westmeath,Westmeath,37,57,18,112
+2024-07-01,2024,3,Wexford,Wexford,91,240,23,354
+2024-07-01,2024,3,Wicklow,Wicklow,34,220,42,296
+2024-10-01,2024,4,Carlow,Carlow,19,68,13,100
+2024-10-01,2024,4,Cavan,Cavan,28,26,10,64
+2024-10-01,2024,4,Clare,Clare,53,82,11,146
+2024-10-01,2024,4,Cork City,Cork,11,292,72,375
+2024-10-01,2024,4,Cork County,Cork,158,459,28,645
+2024-10-01,2024,4,Donegal,Donegal,116,65,7,188
+2024-10-01,2024,4,Dublin City,Dublin,21,20,1114,1155
+2024-10-01,2024,4,Dún Laoghaire-Rathdown,Dublin,8,141,453,602
+2024-10-01,2024,4,Fingal,Dublin,30,790,279,1099
+2024-10-01,2024,4,Galway City,Galway,9,44,43,96
+2024-10-01,2024,4,Galway County,Galway,113,126,7,246
+2024-10-01,2024,4,Kerry,Kerry,63,63,47,173
+2024-10-01,2024,4,Kildare,Kildare,45,385,26,456
+2024-10-01,2024,4,Kilkenny,Kilkenny,36,42,80,158
+2024-10-01,2024,4,Laois,Laois,46,79,23,148
+2024-10-01,2024,4,Leitrim,Leitrim,18,24,8,50
+2024-10-01,2024,4,Limerick,Limerick,46,148,36,230
+2024-10-01,2024,4,Longford,Longford,11,3,5,19
+2024-10-01,2024,4,Louth,Louth,33,256,102,391
+2024-10-01,2024,4,Mayo,Mayo,90,64,32,186
+2024-10-01,2024,4,Meath,Meath,82,357,23,462
+2024-10-01,2024,4,Monaghan,Monaghan,29,5,4,38
+2024-10-01,2024,4,Offaly,Offaly,36,75,0,111
+2024-10-01,2024,4,Roscommon,Roscommon,32,14,10,56
+2024-10-01,2024,4,Sligo,Sligo,24,43,5,72
+2024-10-01,2024,4,South Dublin,Dublin,10,353,11,374
+2024-10-01,2024,4,Tipperary,Tipperary,44,67,7,118
+2024-10-01,2024,4,Waterford,Waterford,33,123,9,165
+2024-10-01,2024,4,Westmeath,Westmeath,47,41,8,96
+2024-10-01,2024,4,Wexford,Wexford,106,157,7,270
+2024-10-01,2024,4,Wicklow,Wicklow,38,257,67,362
+2025-01-01,2025,1,Carlow,Carlow,12,9,4,25
+2025-01-01,2025,1,Cavan,Cavan,12,28,17,57
+2025-01-01,2025,1,Clare,Clare,51,69,9,129
+2025-01-01,2025,1,Cork City,Cork,14,227,37,278
+2025-01-01,2025,1,Cork County,Cork,121,300,21,442
+2025-01-01,2025,1,Donegal,Donegal,89,24,3,116
+2025-01-01,2025,1,Dublin City,Dublin,26,29,628,683
+2025-01-01,2025,1,Dún Laoghaire-Rathdown,Dublin,10,110,121,241
+2025-01-01,2025,1,Fingal,Dublin,22,254,344,620
+2025-01-01,2025,1,Galway City,Galway,7,31,51,89
+2025-01-01,2025,1,Galway County,Galway,88,108,10,206
+2025-01-01,2025,1,Kerry,Kerry,54,27,10,91
+2025-01-01,2025,1,Kildare,Kildare,36,321,59,416
+2025-01-01,2025,1,Kilkenny,Kilkenny,25,90,7,122
+2025-01-01,2025,1,Laois,Laois,14,106,19,139
+2025-01-01,2025,1,Leitrim,Leitrim,6,2,3,11
+2025-01-01,2025,1,Limerick,Limerick,40,108,26,174
+2025-01-01,2025,1,Longford,Longford,15,0,4,19
+2025-01-01,2025,1,Louth,Louth,31,157,27,215
+2025-01-01,2025,1,Mayo,Mayo,55,31,15,101
+2025-01-01,2025,1,Meath,Meath,66,225,7,298
+2025-01-01,2025,1,Monaghan,Monaghan,29,27,14,70
+2025-01-01,2025,1,Offaly,Offaly,38,47,15,100
+2025-01-01,2025,1,Roscommon,Roscommon,26,8,2,36
+2025-01-01,2025,1,Sligo,Sligo,17,36,1,54
+2025-01-01,2025,1,South Dublin,Dublin,11,134,208,353
+2025-01-01,2025,1,Tipperary,Tipperary,50,64,2,116
+2025-01-01,2025,1,Waterford,Waterford,23,126,15,164
+2025-01-01,2025,1,Westmeath,Westmeath,20,37,18,75
+2025-01-01,2025,1,Wexford,Wexford,47,94,21,162
+2025-01-01,2025,1,Wicklow,Wicklow,51,205,49,305
+2025-04-01,2025,2,Carlow,Carlow,14,31,7,52
+2025-04-01,2025,2,Cavan,Cavan,30,29,21,80
+2025-04-01,2025,2,Clare,Clare,82,84,21,187
+2025-04-01,2025,2,Cork City,Cork,15,272,40,327
+2025-04-01,2025,2,Cork County,Cork,150,344,16,510
+2025-04-01,2025,2,Donegal,Donegal,120,28,6,154
+2025-04-01,2025,2,Dublin City,Dublin,23,17,1109,1149
+2025-04-01,2025,2,Dún Laoghaire-Rathdown,Dublin,13,138,676,827
+2025-04-01,2025,2,Fingal,Dublin,23,777,401,1201
+2025-04-01,2025,2,Galway City,Galway,9,40,49,98
+2025-04-01,2025,2,Galway County,Galway,122,93,5,220
+2025-04-01,2025,2,Kerry,Kerry,65,155,1,221
+2025-04-01,2025,2,Kildare,Kildare,55,320,32,407
+2025-04-01,2025,2,Kilkenny,Kilkenny,44,87,12,143
+2025-04-01,2025,2,Laois,Laois,39,182,9,230
+2025-04-01,2025,2,Leitrim,Leitrim,19,11,6,36
+2025-04-01,2025,2,Limerick,Limerick,76,133,12,221
+2025-04-01,2025,2,Longford,Longford,17,4,0,21
+2025-04-01,2025,2,Louth,Louth,25,253,139,417
+2025-04-01,2025,2,Mayo,Mayo,65,25,8,98
+2025-04-01,2025,2,Meath,Meath,75,377,30,482
+2025-04-01,2025,2,Monaghan,Monaghan,38,24,1,63
+2025-04-01,2025,2,Offaly,Offaly,45,15,7,67
+2025-04-01,2025,2,Roscommon,Roscommon,24,0,4,28
+2025-04-01,2025,2,Sligo,Sligo,25,120,0,145
+2025-04-01,2025,2,South Dublin,Dublin,14,286,326,626
+2025-04-01,2025,2,Tipperary,Tipperary,43,163,4,210
+2025-04-01,2025,2,Waterford,Waterford,49,77,8,134
+2025-04-01,2025,2,Westmeath,Westmeath,46,168,22,236
+2025-04-01,2025,2,Wexford,Wexford,76,195,18,289
+2025-04-01,2025,2,Wicklow,Wicklow,41,195,37,273
+2025-07-01,2025,3,Carlow,Carlow,21,26,0,47
+2025-07-01,2025,3,Cavan,Cavan,41,72,2,115
+2025-07-01,2025,3,Clare,Clare,63,80,2,145
+2025-07-01,2025,3,Cork City,Cork,15,369,111,495
+2025-07-01,2025,3,Cork County,Cork,158,365,17,540
+2025-07-01,2025,3,Donegal,Donegal,114,50,9,173
+2025-07-01,2025,3,Dublin City,Dublin,23,5,877,905
+2025-07-01,2025,3,Dún Laoghaire-Rathdown,Dublin,14,93,381,488
+2025-07-01,2025,3,Fingal,Dublin,23,284,451,758
+2025-07-01,2025,3,Galway City,Galway,15,63,42,120
+2025-07-01,2025,3,Galway County,Galway,129,143,5,277
+2025-07-01,2025,3,Kerry,Kerry,70,94,29,193
+2025-07-01,2025,3,Kildare,Kildare,35,453,9,497
+2025-07-01,2025,3,Kilkenny,Kilkenny,24,52,8,84
+2025-07-01,2025,3,Laois,Laois,33,159,39,231
+2025-07-01,2025,3,Leitrim,Leitrim,12,5,0,17
+2025-07-01,2025,3,Limerick,Limerick,77,124,32,233
+2025-07-01,2025,3,Longford,Longford,24,0,11,35
+2025-07-01,2025,3,Louth,Louth,33,202,90,325
+2025-07-01,2025,3,Mayo,Mayo,64,37,22,123
+2025-07-01,2025,3,Meath,Meath,90,446,82,618
+2025-07-01,2025,3,Monaghan,Monaghan,41,42,5,88
+2025-07-01,2025,3,Offaly,Offaly,31,42,2,75
+2025-07-01,2025,3,Roscommon,Roscommon,30,33,1,64
+2025-07-01,2025,3,Sligo,Sligo,29,88,0,117
+2025-07-01,2025,3,South Dublin,Dublin,12,371,785,1168
+2025-07-01,2025,3,Tipperary,Tipperary,55,148,15,218
+2025-07-01,2025,3,Waterford,Waterford,35,155,21,211
+2025-07-01,2025,3,Westmeath,Westmeath,39,129,55,223
+2025-07-01,2025,3,Wexford,Wexford,92,183,3,278
+2025-07-01,2025,3,Wicklow,Wicklow,54,234,48,336
+2025-10-01,2025,4,Carlow,Carlow,22,63,13,98
+2025-10-01,2025,4,Cavan,Cavan,54,34,10,98
+2025-10-01,2025,4,Clare,Clare,68,87,8,163
+2025-10-01,2025,4,Cork City,Cork,18,289,91,398
+2025-10-01,2025,4,Cork County,Cork,194,495,36,725
+2025-10-01,2025,4,Donegal,Donegal,128,104,5,237
+2025-10-01,2025,4,Dublin City,Dublin,16,56,1710,1782
+2025-10-01,2025,4,Dún Laoghaire-Rathdown,Dublin,12,151,320,483
+2025-10-01,2025,4,Fingal,Dublin,28,585,415,1028
+2025-10-01,2025,4,Galway City,Galway,13,71,23,107
+2025-10-01,2025,4,Galway County,Galway,153,199,4,356
+2025-10-01,2025,4,Kerry,Kerry,102,96,19,217
+2025-10-01,2025,4,Kildare,Kildare,52,715,87,854
+2025-10-01,2025,4,Kilkenny,Kilkenny,35,127,10,172
+2025-10-01,2025,4,Laois,Laois,32,182,29,243
+2025-10-01,2025,4,Leitrim,Leitrim,21,39,0,60
+2025-10-01,2025,4,Limerick,Limerick,90,135,13,238
+2025-10-01,2025,4,Longford,Longford,21,2,0,23
+2025-10-01,2025,4,Louth,Louth,38,418,126,582
+2025-10-01,2025,4,Mayo,Mayo,97,61,18,176
+2025-10-01,2025,4,Meath,Meath,111,517,106,734
+2025-10-01,2025,4,Monaghan,Monaghan,41,48,5,94
+2025-10-01,2025,4,Offaly,Offaly,43,36,2,81
+2025-10-01,2025,4,Roscommon,Roscommon,35,59,2,96
+2025-10-01,2025,4,Sligo,Sligo,31,44,0,75
+2025-10-01,2025,4,South Dublin,Dublin,13,486,870,1369
+2025-10-01,2025,4,Tipperary,Tipperary,79,166,13,258
+2025-10-01,2025,4,Waterford,Waterford,48,147,16,211
+2025-10-01,2025,4,Westmeath,Westmeath,50,121,35,206
+2025-10-01,2025,4,Wexford,Wexford,94,231,6,331
+2025-10-01,2025,4,Wicklow,Wicklow,51,314,99,464
+2026-01-01,2026,1,Carlow,Carlow,17,28,4,49
+2026-01-01,2026,1,Cavan,Cavan,41,30,4,75
+2026-01-01,2026,1,Clare,Clare,58,93,0,151
+2026-01-01,2026,1,Cork City,Cork,14,293,101,408
+2026-01-01,2026,1,Cork County,Cork,146,478,20,644
+2026-01-01,2026,1,Donegal,Donegal,94,131,4,229
+2026-01-01,2026,1,Dublin City,Dublin,19,29,965,1013
+2026-01-01,2026,1,Dún Laoghaire-Rathdown,Dublin,14,83,252,349
+2026-01-01,2026,1,Fingal,Dublin,13,212,207,432
+2026-01-01,2026,1,Galway City,Galway,10,44,49,103
+2026-01-01,2026,1,Galway County,Galway,123,110,28,261
+2026-01-01,2026,1,Kerry,Kerry,70,125,6,201
+2026-01-01,2026,1,Kildare,Kildare,41,425,39,505
+2026-01-01,2026,1,Kilkenny,Kilkenny,45,101,23,169
+2026-01-01,2026,1,Laois,Laois,37,190,16,243
+2026-01-01,2026,1,Leitrim,Leitrim,16,13,4,33
+2026-01-01,2026,1,Limerick,Limerick,53,66,21,140
+2026-01-01,2026,1,Longford,Longford,19,8,6,33
+2026-01-01,2026,1,Louth,Louth,36,302,111,449
+2026-01-01,2026,1,Mayo,Mayo,73,41,16,130
+2026-01-01,2026,1,Meath,Meath,69,171,6,246
+2026-01-01,2026,1,Monaghan,Monaghan,35,33,11,79
+2026-01-01,2026,1,Offaly,Offaly,37,20,2,59
+2026-01-01,2026,1,Roscommon,Roscommon,27,38,3,68
+2026-01-01,2026,1,Sligo,Sligo,21,52,0,73
+2026-01-01,2026,1,South Dublin,Dublin,14,322,407,743
+2026-01-01,2026,1,Tipperary,Tipperary,74,105,2,181
+2026-01-01,2026,1,Waterford,Waterford,31,138,8,177
+2026-01-01,2026,1,Westmeath,Westmeath,30,27,0,57
+2026-01-01,2026,1,Wexford,Wexford,75,197,19,291
+2026-01-01,2026,1,Wicklow,Wicklow,59,187,19,265
+2026-04-01,2026,2,Carlow,Carlow,22,75,2,99
+2026-04-01,2026,2,Cavan,Cavan,34,68,6,108
+2026-04-01,2026,2,Clare,Clare,68,93,17,178
+2026-04-01,2026,2,Cork City,Cork,13,251,126,390
+2026-04-01,2026,2,Cork County,Cork,165,330,14,509
+2026-04-01,2026,2,Donegal,Donegal,103,95,6,204
+2026-04-01,2026,2,Dublin City,Dublin,19,91,1170,1280
+2026-04-01,2026,2,Dún Laoghaire-Rathdown,Dublin,8,85,214,307
+2026-04-01,2026,2,Fingal,Dublin,15,551,454,1020
+2026-04-01,2026,2,Galway City,Galway,7,16,18,41
+2026-04-01,2026,2,Galway County,Galway,127,75,35,237
+2026-04-01,2026,2,Kerry,Kerry,61,105,27,193
+2026-04-01,2026,2,Kildare,Kildare,42,418,132,592
+2026-04-01,2026,2,Kilkenny,Kilkenny,57,112,3,172
+2026-04-01,2026,2,Laois,Laois,42,155,11,208
+2026-04-01,2026,2,Leitrim,Leitrim,12,14,6,32
+2026-04-01,2026,2,Limerick,Limerick,66,90,29,185
+2026-04-01,2026,2,Longford,Longford,23,38,3,64
+2026-04-01,2026,2,Louth,Louth,27,384,65,476
+2026-04-01,2026,2,Mayo,Mayo,59,48,8,115
+2026-04-01,2026,2,Meath,Meath,68,358,35,461
+2026-04-01,2026,2,Monaghan,Monaghan,43,45,4,92
+2026-04-01,2026,2,Offaly,Offaly,37,91,17,145
+2026-04-01,2026,2,Roscommon,Roscommon,33,36,5,74
+2026-04-01,2026,2,Sligo,Sligo,25,85,2,112
+2026-04-01,2026,2,South Dublin,Dublin,6,399,168,573
+2026-04-01,2026,2,Tipperary,Tipperary,54,92,23,169
+2026-04-01,2026,2,Waterford,Waterford,39,102,10,151
+2026-04-01,2026,2,Westmeath,Westmeath,52,101,15,168
+2026-04-01,2026,2,Wexford,Wexford,59,194,17,270
+2026-04-01,2026,2,Wicklow,Wicklow,41,141,16,198
+2026-07-01,2026,3,Carlow,Carlow,18,13,26,57
+2026-07-01,2026,3,Cavan,Cavan,26,65,4,95
+2026-07-01,2026,3,Clare,Clare,72,68,22,162
+2026-07-01,2026,3,Cork City,Cork,10,235,398,643
+2026-07-01,2026,3,Cork County,Cork,188,496,14,698
+2026-07-01,2026,3,Donegal,Donegal,118,95,7,220
+2026-07-01,2026,3,Dublin City,Dublin,26,127,1061,1214
+2026-07-01,2026,3,Dún Laoghaire-Rathdown,Dublin,11,226,504,741
+2026-07-01,2026,3,Fingal,Dublin,22,564,386,972
+2026-07-01,2026,3,Galway City,Galway,11,59,146,216
+2026-07-01,2026,3,Galway County,Galway,154,134,46,334
+2026-07-01,2026,3,Kerry,Kerry,66,60,28,154
+2026-07-01,2026,3,Kildare,Kildare,45,361,166,572
+2026-07-01,2026,3,Kilkenny,Kilkenny,47,109,2,158
+2026-07-01,2026,3,Laois,Laois,32,128,0,160
+2026-07-01,2026,3,Leitrim,Leitrim,20,0,2,22
+2026-07-01,2026,3,Limerick,Limerick,60,150,26,236
+2026-07-01,2026,3,Longford,Longford,14,44,9,67
+2026-07-01,2026,3,Louth,Louth,33,302,35,370
+2026-07-01,2026,3,Mayo,Mayo,79,65,1,145
+2026-07-01,2026,3,Meath,Meath,80,411,93,584
+2026-07-01,2026,3,Monaghan,Monaghan,44,20,3,67
+2026-07-01,2026,3,Offaly,Offaly,35,82,5,122
+2026-07-01,2026,3,Roscommon,Roscommon,33,47,2,82
+2026-07-01,2026,3,Sligo,Sligo,32,45,0,77
+2026-07-01,2026,3,South Dublin,Dublin,10,423,360,793
+2026-07-01,2026,3,Tipperary,Tipperary,52,91,5,148
+2026-07-01,2026,3,Waterford,Waterford,32,191,18,241
+2026-07-01,2026,3,Westmeath,Westmeath,42,167,15,224
+2026-07-01,2026,3,Wexford,Wexford,74,191,49,314
+2026-07-01,2026,3,Wicklow,Wicklow,41,194,31,266
