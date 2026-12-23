@@ -1,7 +1,7 @@
 {
   "name": "ireland-new-homes",
   "title": "New Homes Built in Ireland by Council",
-  "description": "Ireland finished 36,000 new homes in 2025, eight times as many as in 2013. New houses and apartments completed in each of the 31 council areas, every quarter since 2011, with yearly totals and homes per 1,000 people.",
+  "description": "Ireland finished 36,000 new homes in 2025, eight times as many as in 2013, the lowest year since the count began in 2011. New houses and apartments completed in each of the 31 council areas, every quarter since 2011, with yearly totals and homes per 1,000 people.",
   "keywords": [
     "new homes built in Ireland",
     "Ireland new dwelling completions",
@@ -482,7 +482,7 @@
     {
       "name": "homes-by-year",
       "title": "Ireland finished 36,000 new homes in 2025, eight times as many as in 2013",
-      "description": "New homes finished each year, by type. A year appears once all four of its quarters are in.",
+      "description": "New homes finished each year, by type. 2013 was the lowest year since this count began in 2011. A year appears once all four of its quarters are in.",
       "resources": [
         "new-homes-by-year"
       ],
