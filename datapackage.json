@@ -735,7 +735,8 @@
                 "type": "nominal",
                 "sort": {
                   "field": "rate",
-                  "order": "descending"
+                  "order": "descending",
+                  "op": "max"
                 },
                 "axis": {
                   "title": null,
@@ -843,7 +844,8 @@
                 "type": "nominal",
                 "sort": {
                   "field": "rate",
-                  "order": "descending"
+                  "order": "descending",
+                  "op": "max"
                 }
               },
               "x": {
